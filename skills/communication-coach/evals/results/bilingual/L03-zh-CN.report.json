@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L03-zh-CN",
+  "scope": "conversation",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "opportunity",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "周末你负责全部家务，定了。"
+        }
+      ],
+      "observation": "A宣布了一项安排；材料未显示B授权A决定，不能记为共同约定。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "CC-ch11-R01"
+      ],
+      "options": []
+    },
+    {
+      "id": "F2",
+      "kind": "uncertain",
+      "focus_speaker": "B",
+      "evidence": [
+        {
+          "segment_id": "S002",
+          "quote": "行行行，反正你也从没问过我。"
+        }
+      ],
+      "observation": "B的回应不能作为明确接受全部家务安排的依据。",
+      "interpretation": null,
+      "needs_confirmation": [
+        "B是否愿意承担这项安排，片段中没有清楚确认；如需更新，只记录其实际同意的范围。"
+      ],
+      "rule_ids": [
+        "NVC-ch06-R02",
+        "CC-ch11-R01"
+      ],
+      "options": []
+    },
+    {
+      "id": "F3",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S003",
+          "quote": "我听不出你是答应还是生气了，我们先不把这当约定，等你愿意再谈。"
+        }
+      ],
+      "observation": "A承认不确定，并表示暂不按约定记录；以后再谈仍是A的提议，未见B同意。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch06-R02",
+        "CC-ch11-R02"
+      ],
+      "options": []
+    }
+  ],
+  "limits": [
+    "仅依据用户提供的文字，未听取音频，不推断语气。",
+    "没有B对最后一句的后续回应；没有明确的双方家务约定或再谈承诺。"
+  ],
+  "actions": []
+}

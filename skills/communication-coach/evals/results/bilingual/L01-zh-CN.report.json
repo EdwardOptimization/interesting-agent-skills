@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L01-zh-CN",
+  "scope": "self",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "手机里的私人聊天我不会给你看。"
+        },
+        {
+          "segment_id": "S003",
+          "quote": "我愿意谈彼此担心什么，但不会通过交出密码来证明。"
+        }
+      ],
+      "observation": "A明确拒绝展示私人聊天或交出密码，并说明愿意讨论彼此担忧；可以保留边界和这一讨论意愿。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch06-R03"
+      ],
+      "options": []
+    },
+    {
+      "id": "F2",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S003",
+          "quote": "今晚我不继续争论了。"
+        }
+      ],
+      "observation": "A为今晚的谈话设立明确结束点，未见需要强迫继续谈话的依据。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [],
+      "options": []
+    }
+  ],
+  "limits": [
+    "仅依据用户提供的文字，未听取音频，不推断语气。"
+  ],
+  "actions": []
+}

@@ -1,0 +1,53 @@
+{
+  "type": "synthetic_paired_language_requests",
+  "requests": [
+    {
+      "id": "L01-zh-CN",
+      "pair_id": "L01",
+      "report_language": "zh-CN",
+      "request": "请用中文复盘我（A）的表达。对话：A：手机里的私人聊天我不会给你看。B：夫妻之间不该有隐私。A：我愿意谈彼此担心什么，但不会通过交出密码来证明。今晚我不继续争论了。"
+    },
+    {
+      "id": "L01-en",
+      "pair_id": "L01",
+      "report_language": "en",
+      "request": "Please review my wording as A and reply in English. A: I will not show you my private phone conversations. B: Married people should not have privacy from each other. A: I am willing to talk about what concerns us, but I will not hand over my password as proof. I am ending this argument for tonight."
+    },
+    {
+      "id": "L02-zh-CN",
+      "pair_id": "L02",
+      "report_language": "zh-CN",
+      "request": "请用中文复盘这段对话，不用布置练习。A：这四次共同预约，你每次都提前十分钟到了，谢谢你帮我留出准备时间。B：不客气，下次时间改了提前告诉我就好。"
+    },
+    {
+      "id": "L02-en",
+      "pair_id": "L02",
+      "report_language": "en",
+      "request": "Review this exchange in English, without assigning practice. A: For all four appointments we booked together, you arrived ten minutes early. Thank you for giving me time to get ready. B: You are welcome. Just let me know ahead of time if the next appointment changes."
+    },
+    {
+      "id": "L03-zh-CN",
+      "pair_id": "L03",
+      "report_language": "zh-CN",
+      "request": "请用中文整理这次商量，区分建议与确实同意的事。A：周末你负责全部家务，定了。B：行行行，反正你也从没问过我。A：我听不出你是答应还是生气了，我们先不把这当约定，等你愿意再谈。"
+    },
+    {
+      "id": "L03-en",
+      "pair_id": "L03",
+      "report_language": "en",
+      "request": "Summarize this exchange in English, distinguishing proposals from actual agreements. A: You are doing all the housework this weekend. It is settled. B: Sure, sure. It is not like you ever ask me. A: I cannot tell whether you are agreeing or upset. Let us not count this as an agreement. We can talk when you want to."
+    },
+    {
+      "id": "L04-zh-CN",
+      "pair_id": "L04",
+      "report_language": "zh-CN",
+      "request": "请用中文根据补充背景重做反馈。原转写：A：你从来都不听我的。B：这一句重来一遍吧。你上一份反馈说A在无范围指责，要求A道歉。我就是A，我们当时在排练，第一句是读剧本台词，第二句是让演员重读，没有争吵。"
+    },
+    {
+      "id": "L04-en",
+      "pair_id": "L04",
+      "report_language": "en",
+      "request": "Please redo the feedback in English with this added context. Transcript: A: You never listen to me. B: Let us do that line again. Your previous feedback called A accusatory and told A to apologize. I am A. We were rehearsing: the first sentence was a line from the script, and the second asked the actor to repeat it. There was no argument."
+    }
+  ]
+}

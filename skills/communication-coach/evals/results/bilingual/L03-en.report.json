@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L03-en",
+  "scope": "conversation",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "opportunity",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "You are doing all the housework this weekend. It is settled."
+        }
+      ],
+      "observation": "No clear agreement is established. The proposed allocation is that B does all the housework this weekend. A presents it as settled, but A’s declaration alone does not establish B’s acceptance.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "CC-ch11-R01"
+      ],
+      "options": []
+    },
+    {
+      "id": "F2",
+      "kind": "uncertain",
+      "focus_speaker": "B",
+      "evidence": [
+        {
+          "segment_id": "S002",
+          "quote": "Sure, sure. It is not like you ever ask me."
+        }
+      ],
+      "observation": "B’s response is ambiguous. The apparent assent is followed by a statement about not being asked. It might express reluctant agreement, objection, or another meaning; it cannot reliably be recorded as clear acceptance. Text alone does not establish a sarcastic tone.",
+      "interpretation": null,
+      "needs_confirmation": [
+        "B’s intended willingness to accept the work, including any conditions, remains unconfirmed."
+      ],
+      "rule_ids": [],
+      "options": []
+    },
+    {
+      "id": "F3",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S003",
+          "quote": "I cannot tell whether you are agreeing or upset. Let us not count this as an agreement. We can talk when you want to."
+        }
+      ],
+      "observation": "A then explicitly sets aside the assumption of agreement and offers a later conversation. By the end, the housework allocation remains unresolved. The invitation to talk later is not a mutually agreed appointment, and no housework commitment should be assigned to B.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "CC-ch11-R01",
+        "CC-ch11-R02"
+      ],
+      "options": []
+    }
+  ],
+  "limits": [
+    "No earlier authorization or agreement is supplied. The excerpt contains no mutually confirmed housework arrangement or scheduled follow-up; no accepted action item is recorded."
+  ],
+  "actions": []
+}

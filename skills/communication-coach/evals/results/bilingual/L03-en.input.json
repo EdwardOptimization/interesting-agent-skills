@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L03-en",
+  "scope": "conversation",
+  "target_speaker": null,
+  "goal": "Summarize in English, distinguishing proposals from actual agreements.",
+  "source": {
+    "kind": "transcript_json",
+    "audio_reviewed": false
+  },
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "You are doing all the housework this weekend. It is settled.",
+      "start_ms": null,
+      "end_ms": null
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "Sure, sure. It is not like you ever ask me.",
+      "start_ms": null,
+      "end_ms": null
+    },
+    {
+      "id": "S003",
+      "speaker": "A",
+      "text": "I cannot tell whether you are agreeing or upset. Let us not count this as an agreement. We can talk when you want to.",
+      "start_ms": null,
+      "end_ms": null
+    }
+  ],
+  "available_evidence": [
+    "text"
+  ],
+  "stats": {
+    "segments": 3,
+    "known_speakers": [
+      "A",
+      "B"
+    ],
+    "segments_with_time": 0
+  }
+}

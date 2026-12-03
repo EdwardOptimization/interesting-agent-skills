@@ -1,0 +1,22 @@
+{
+  "conversation_id": "L03-zh-CN",
+  "scope": "conversation",
+  "target_speaker": null,
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "周末你负责全部家务，定了。"
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "行行行，反正你也从没问过我。"
+    },
+    {
+      "id": "S003",
+      "speaker": "A",
+      "text": "我听不出你是答应还是生气了，我们先不把这当约定，等你愿意再谈。"
+    }
+  ]
+}

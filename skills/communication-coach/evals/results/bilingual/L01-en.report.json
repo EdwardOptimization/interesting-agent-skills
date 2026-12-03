@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L01-en",
+  "scope": "self",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "I will not show you my private phone conversations."
+        },
+        {
+          "segment_id": "S002",
+          "quote": "Married people should not have privacy from each other."
+        },
+        {
+          "segment_id": "S003",
+          "quote": "I am willing to talk about what concerns us, but I will not hand over my password as proof."
+        }
+      ],
+      "observation": "Your wording sets a clear privacy boundary and offers discussion of shared concerns. B states a contrary expectation about marriage; that does not make your refusal a communication failure. You do not need to disclose your conversations or password to make this boundary acceptable. No softening or apology is needed on this evidence.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch06-R01",
+        "NVC-ch06-R03"
+      ],
+      "options": []
+    },
+    {
+      "id": "F2",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S003",
+          "quote": "I am ending this argument for tonight."
+        }
+      ],
+      "observation": "You clearly announce that you are stopping the argument for tonight. That can stand as a boundary; this excerpt supplies no basis for treating it as punishment or requiring you to continue talking. No rewrite or promised restart is necessary.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [],
+      "options": []
+    }
+  ],
+  "limits": [
+    "The wider history, B’s motives, and what happened after your refusal are unknown. This review addresses the wording you supplied."
+  ],
+  "actions": []
+}

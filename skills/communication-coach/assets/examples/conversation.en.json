@@ -1,0 +1,28 @@
+{
+  "conversation_id": "DemoEn",
+  "scope": "self",
+  "target_speaker": "A",
+  "goal": "Review my wording about shared housework",
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "You never help with this. I'm doing everything."
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "I handled the shopping yesterday. What needs doing today?"
+    },
+    {
+      "id": "S003",
+      "speaker": "A",
+      "text": "I put that too broadly. Could you clear the table today?"
+    },
+    {
+      "id": "S004",
+      "speaker": "B",
+      "text": "Yes, I'll clear it after dinner."
+    }
+  ]
+}

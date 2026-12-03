@@ -1,0 +1,145 @@
+{
+  "id": "KIDS-ch03",
+  "book_id": "KIDS",
+  "title": "代替惩罚",
+  "kind": "chapter",
+  "source_summary": [
+    "作者将惩罚与共同解决问题对比，建议先了解孩子的感受和需要，再简短表达成人的关切。",
+    "共同解决问题包括邀请方案、先记录后筛选、选择双方能接受的做法并确认执行。",
+    "儿童提出的想法可以被听见，不代表所有想法最终都会被接受。",
+    "当计划失效时，作者建议重开讨论，检视困难或调整方案；孩子成长也会改变适用条件。"
+  ],
+  "key_distinctions": [
+    "听取方案与赞同方案不同",
+    "承担责任与受辱受罚不同",
+    "修订计划与认定孩子故意违约不同"
+  ],
+  "application_ideas": [
+    "复盘从寻找惩罚转向梳理问题、修复和可执行方案。",
+    "当前仍有伤害时先停止伤害，再进入协商。"
+  ],
+  "limitations": [
+    "漫画和练习含打人情境，不能把共情理解成等待伤害自行停止。",
+    "弱小儿童不能被要求独自解决更大孩子的伤害。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-ch03-R01",
+      "title": "用共同解决问题替代羞辱性惩罚",
+      "source_claim": "本节示范倾听、表达关切、汇集方案、筛选与确认执行。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0010.xhtml",
+          "block_ids": [
+            "p0004",
+            "p0005",
+            "p0013",
+            "p0015",
+            "p0017",
+            "p0019",
+            "p0024"
+          ]
+        }
+      ],
+      "project_adaptation": "在安全恢复后列双方关切和可行方案，不让孩子被迫认同成人解释。",
+      "observable_signals": [
+        "争论只围绕罚什么",
+        "双方各自关切尚未被表达"
+      ],
+      "requires_context": [
+        "当前伤害是否已停止",
+        "孩子是否能参与讨论"
+      ],
+      "do_not_infer": [
+        "惩罚越重越有效",
+        "未成年受伤者应自行协商"
+      ],
+      "response_options": [
+        "先把彼此需要写下来，再各提两个可以尝试的办法。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：你把哥哥的模型弄坏了，跪着想清楚！",
+          "expected": "candidate",
+          "rationale": "应转向保护、修复和具体责任，不能沿用羞辱。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：先把剪刀放下，我来保管，等安全后我们商量材料怎么分。",
+          "expected": "do_not_flag",
+          "rationale": "先防伤害的边界不应误报为惩罚。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：这周你不能用了。",
+          "expected": "insufficient_context",
+          "rationale": "需要知道是相关保护措施还是报复性剥夺。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch03-R02",
+      "title": "计划失效后先找卡点再调整",
+      "source_claim": "作者建议计划失效时重开讨论，并承认成长会改变计划适用性。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0010.xhtml",
+          "block_ids": [
+            "p0060",
+            "p0061",
+            "p0062",
+            "p0063",
+            "p0064"
+          ]
+        }
+      ],
+      "project_adaptation": "复盘时核对执行条件和下一步修改，不以一次失败推断诚信或品格。",
+      "observable_signals": [
+        "有共同约定但未执行",
+        "回应直接升级为人格指责"
+      ],
+      "requires_context": [
+        "原约定是否清楚",
+        "能力、资源或情境是否变化"
+      ],
+      "do_not_infer": [
+        "故意背叛",
+        "调整方案代表纵容"
+      ],
+      "response_options": [
+        "上次办法哪里不好用？我们保留哪些，改掉哪些？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：又忘记整理，你说话从来不算数！",
+          "expected": "candidate",
+          "rationale": "需要先核对原计划和执行障碍。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "孩子：架子太高够不到。家长：那我们把盒子换到低处。",
+          "expected": "do_not_flag",
+          "rationale": "针对真实障碍修订方案。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "孩子：我忘了。",
+          "expected": "insufficient_context",
+          "rationale": "原因不足，不能马上决定加罚或重做计划。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "为一个重复发生的小冲突写出双方关切、三个方案和一次复查安排。",
+    "success_criteria": [
+      "安全先恢复",
+      "方案允许筛选",
+      "复查不等于追责"
+    ]
+  }
+}

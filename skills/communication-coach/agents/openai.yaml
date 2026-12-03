@@ -1,0 +1,4 @@
+interface:
+  display_name: "Communication Coach"
+  short_description: "Traceable conversation review in English and Chinese"
+  default_prompt: "Use $communication-coach to review this conversation in my preferred language, preserve original quotations, and offer optional suggestions."

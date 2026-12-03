@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L02-zh-CN",
+  "scope": "conversation",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "这四次共同预约，你每次都提前十分钟到了，谢谢你帮我留出准备时间。"
+        }
+      ],
+      "observation": "A的感谢有具体行为及本人报告的帮助；频率限定在这四次预约。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch14-R01",
+        "NVC-ch03-R02"
+      ],
+      "options": []
+    },
+    {
+      "id": "F2",
+      "kind": "helpful",
+      "focus_speaker": "B",
+      "evidence": [
+        {
+          "segment_id": "S002",
+          "quote": "不客气，下次时间改了提前告诉我就好。"
+        }
+      ],
+      "observation": "B简短回应感谢并表达变更时间时提前通知的请求；材料未显示A是否接受。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch14-R01"
+      ],
+      "options": []
+    }
+  ],
+  "limits": [
+    "仅依据用户提供的文字，未听取音频，不推断语气。"
+  ],
+  "actions": []
+}

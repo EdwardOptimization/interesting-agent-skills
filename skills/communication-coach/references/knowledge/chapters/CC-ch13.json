@@ -1,0 +1,160 @@
+{
+  "id": "CC-ch13",
+  "book_id": "CC",
+  "title": "第13章 综合应用：关键对话的准备和学习工具",
+  "kind": "chapter",
+  "source_summary": [
+    "本章把复杂方法收敛为观察对话状态和维护交流条件两条原则，也允许从一个当前有用的小技巧开始。",
+    "作者建议借助共同表达和练习把技巧变成习惯，不要求一次记住所有缩写和原则。",
+    "综合练习表把九个原则与可问的问题连接；它是准备工具，不是监测者给家庭打分的量表。",
+    "照护与财产的扩展案例串联选题、目标、解释、倾听、表达和行动，显示同一谈话可能同时有情感、费用和后续安排。",
+    "作者鼓励允许阶段性进步和停顿，但对努力必定改善、及时处理必定更好的强保证不采用。"
+  ],
+  "key_distinctions": [
+    "按当前问题选技巧与套完整九步不同",
+    "对话过程信号与人格判断不同",
+    "同一事件的情感关切与具体安排不同",
+    "书中个案结果与可预测的现实结果不同"
+  ],
+  "application_ideas": [
+    "按问题只加载一至三个相关章节，给一次可选练习和可纠正反馈。",
+    "同一片段跨多理论只输出一次观察，避免读者被重复挑错。"
+  ],
+  "limitations": [
+    "本章把安全感不足视为大多数问题根源及90%有效机会的表述不作为经验证据。",
+    "即使是伴侣或家人，触摸也需要尊重当下意愿，不能因关系身份假定同意。",
+    "照护、继承、费用补偿案例不作为财产权或法律责任依据，也不能以未提前请求为由否定真实负担。",
+    "不从案例推断缺席家人的情绪或动机，不要求无限维持交流。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch13-R01",
+      "title": "一次只选一个值得练习的沟通动作",
+      "source_claim": "作者允许从具体技巧或原则入手，并强调练习、反复和不必完美。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_041.html",
+          "block_ids": [
+            "p0007",
+            "p0008",
+            "p0009",
+            "p0010",
+            "p0011",
+            "p0012",
+            "p0013",
+            "p0088",
+            "p0089"
+          ]
+        }
+      ],
+      "project_adaptation": "根据用户目标选一个动作，下一次由本人反馈适不适合，不把整套理论变成必做清单。",
+      "observable_signals": [
+        "用户表示规则太多或改不过来",
+        "已经选定一项具体改善目标"
+      ],
+      "requires_context": [
+        "用户当前最关心的片段",
+        "是否愿意尝试而非被要求"
+      ],
+      "do_not_infer": [
+        "未做到全部步骤等于失败",
+        "坚持必然改善关系"
+      ],
+      "response_options": [
+        "下次先试一次把自己的理解问成可纠正的问题，之后再看有没有帮助。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "用户：每次都要顾九个原则，我根本说不了话。",
+          "expected": "candidate",
+          "rationale": "适合缩为一项自愿练习，降低负担。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "用户：这次我只想把事实核对清楚，不想继续练习。",
+          "expected": "do_not_flag",
+          "rationale": "尊重本轮目标，不强推练习。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "用户：都没用。",
+          "expected": "insufficient_context",
+          "rationale": "不知道试过什么及环境是否安全，不能归因缺乏坚持。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch13-R02",
+      "title": "复杂谈话先分议题，再确认本轮处理哪项",
+      "source_claim": "本章扩展案例区分照护感受、实际费用、信任与财产安排，再逐项核对并决定下一步。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_041.html",
+          "block_ids": [
+            "p0023",
+            "p0024",
+            "p0030",
+            "p0031",
+            "p0032",
+            "p0054",
+            "p0055",
+            "p0065",
+            "p0068",
+            "p0070",
+            "p0071",
+            "p0072",
+            "p0073",
+            "p0074"
+          ]
+        }
+      ],
+      "project_adaptation": "将当事人已表达的议题分列并协商先后，不替他们决定法定义务、补偿额度或隐藏情绪。",
+      "observable_signals": [
+        "谈话同时涉及感受、账目和未来任务",
+        "回应在不同议题间跳转"
+      ],
+      "requires_context": [
+        "每人明确说出的关切",
+        "哪些事项需要其他材料或专业支持"
+      ],
+      "do_not_infer": [
+        "谁照护更多就自动有某种法律份额",
+        "未提前提出就无权表达负担"
+      ],
+      "response_options": [
+        "你们现在想先核对费用、谈照护感受，还是安排接下来谁做什么？其他事项可以保留待谈。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：我想核对这月照护开销。乙：你就是不把我们当家人。",
+          "expected": "candidate",
+          "rationale": "具体费用与关系评价混在一起，适合分列议题。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：今天先看账目，感受部分我想以后自愿再谈。乙：可以。",
+          "expected": "do_not_flag",
+          "rationale": "议题和选择已明确，无需强行同步处理全部问题。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：这个家都是我在撑。",
+          "expected": "insufficient_context",
+          "rationale": "可能有具体负担，也可能表达感受，需询问其本轮目标。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "选一段复杂对话，只列本人已表达的议题，并选一个本轮愿意练习的动作；未决定事项保留。",
+    "success_criteria": [
+      "议题不凭空推断",
+      "不强制一次解决",
+      "尊重拒绝和专业事项边界"
+    ]
+  }
+}

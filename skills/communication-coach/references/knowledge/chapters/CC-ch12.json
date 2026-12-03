@@ -1,0 +1,229 @@
+{
+  "id": "CC-ch12",
+  "book_id": "CC",
+  "title": "第12章 案例分析",
+  "kind": "chapter",
+  "source_summary": [
+    "本章用骚扰、配偶沟通、信任、积极性和隐私五组案例说明如何选择此前技巧；并非对复杂问题的独立效果验证。",
+    "作者在骚扰案例中先讨论私下表达，也提出严重或无效时寻求机构介入；项目不将私下沟通设为得到保护的前提。",
+    "关于信任，作者强调因事项与程度而异，并区分动机和能力，不必将一次失误扩大为整个人完全不可信。",
+    "关于积极性，作者建议明确期望、遇到障碍时的汇报和支持，而非暗示对方应自动知道。",
+    "关于敏感内容，作者建议具体、尊重和不夸大；其不会冒犯等保证不采纳。"
+  ],
+  "key_distinctions": [
+    "针对事项的信任与整体人格判断不同",
+    "隐私保护与让问题只能私下处理不同",
+    "明确任务期望与要求读心不同",
+    "技巧示例与保证成功不同"
+  ],
+  "application_ideas": [
+    "复盘先明确这是日常协作还是需要停止伤害的场景，再选卡；不是所有情况都推荐继续谈。",
+    "报告可以指出不确定的具体风险，不给人贴可信度总分。"
+  ],
+  "limitations": [
+    "不采纳本章技巧可以解决任何问题的绝对保证。",
+    "未及时反对、长期忍受或不敢私下谈不分摊骚扰责任；不得要求受影响者先尊重施害者。",
+    "尊重隐私不等于不许求助、留存材料或寻求专业支持。",
+    "不把配偶敏感一概归因于另一方不会说话，也不推断长期关系走向。",
+    "没有访问书外博客数据库和案例。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch12-R01",
+      "title": "把信任判断限定到具体事项与证据",
+      "source_claim": "本章区分不同事项、程度、动机与能力，建议不要把一项信任受损扩展成整体品质结论。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0025",
+            "p0028",
+            "p0029",
+            "p0031",
+            "p0032",
+            "p0033"
+          ]
+        }
+      ],
+      "project_adaptation": "核对某事项的实际风险和安排；允许严重越界改变接触边界，不要求为了公平维持其他信任。",
+      "observable_signals": [
+        "一次失误被直接扩大为所有品质",
+        "或把真实风险要求说成不信任人格"
+      ],
+      "requires_context": [
+        "事件严重性和相关证据",
+        "需要决定哪项具体授权"
+      ],
+      "do_not_infer": [
+        "每次失约都可忽略",
+        "设边界是惩罚或必须重新信任"
+      ],
+      "response_options": [
+        "这次影响的是哪项安排？你需要怎样的具体保障，或选择不再授权？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：你上次忘买盐，以后任何事都不配决定。",
+          "expected": "candidate",
+          "rationale": "把小事项扩成整体否定，适合缩回具体安排。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：你泄露过我的地址，我决定不再告诉你新住址。",
+          "expected": "do_not_flag",
+          "rationale": "相关越界支持具体保护边界，不强求恢复信任。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：我不信你了。",
+          "expected": "insufficient_context",
+          "rationale": "需要知道事件和范围，不能裁定过度概括。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch12-R02",
+      "title": "敏感反馈以必要性、具体性和本人选择为前提",
+      "source_claim": "作者建议就敏感事项具体而尊重地表达，避免玩笑、外号和夸大。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0043",
+            "p0044",
+            "p0046",
+            "p0047",
+            "p0048",
+            "p0049",
+            "p0050"
+          ]
+        }
+      ],
+      "project_adaptation": "先核对反馈是否必要及是否愿意听，再选合适场合；不保证内容不会使人不适，不公开羞辱。",
+      "observable_signals": [
+        "用外号或群体玩笑影射个人问题",
+        "对方明确表示希望私下或暂不讨论"
+      ],
+      "requires_context": [
+        "是否影响具体协作或属于私人领域",
+        "当事人是否愿意接收及需要谁支持"
+      ],
+      "do_not_infer": [
+        "说为你好就可评论任何隐私",
+        "对方受伤证明其太敏感"
+      ],
+      "response_options": [
+        "有一件和这次合作相关的具体情况，你愿意现在私下听听吗？也可以另约。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲在群里：大家都知道谁最不讲卫生，自己反省。",
+          "expected": "candidate",
+          "rationale": "公开影射和羞辱，宜停止并核对必要性。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：这属于我的私人安排，我不想讨论。乙：明白。",
+          "expected": "do_not_flag",
+          "rationale": "隐私边界应保留，不判为不接受建议。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：有件事我想提醒你。",
+          "expected": "insufficient_context",
+          "rationale": "尚无内容和同意信息，不能认定有帮助或越界。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "选一个敏感反馈，先写必要性、可核对事实、接收选择与可寻求支持的方式。",
+    "success_criteria": [
+      "不公开羞辱",
+      "可拒绝非必要隐私评论",
+      "不把技巧设为求助前提"
+    ]
+  },
+  "subtopics": [
+    {
+      "title": "骚扰",
+      "distillation": "保留表达边界与寻求支持的选项，不采用先私下谈才能求助的顺序。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0006",
+            "p0010",
+            "p0012",
+            "p0015",
+            "p0016"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "配偶交流受阻",
+      "distillation": "来源建议具体陈述和恢复交流条件；不能自动把问题归为另一方不会说话。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0017",
+            "p0020",
+            "p0022",
+            "p0023"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "具体信任",
+      "distillation": "区分事项与能力风险，不输出整体可信度评分。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0025",
+            "p0028",
+            "p0029",
+            "p0033"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "任务积极性",
+      "distillation": "把期望、障碍汇报和支持说清；资源和能力不能被态度标签替代。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0034",
+            "p0039",
+            "p0041",
+            "p0042"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "敏感与隐私",
+      "distillation": "限制评论范围，避免玩笑影射，尊重个人边界与接收选择。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_039.html",
+          "block_ids": [
+            "p0043",
+            "p0047",
+            "p0049",
+            "p0050"
+          ]
+        }
+      ]
+    }
+  ]
+}

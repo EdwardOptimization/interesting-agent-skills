@@ -1,0 +1,192 @@
+{
+  "status": "project_synthesis_not_a_unified_scientific_model",
+  "principles": [
+    {
+      "id": "P01",
+      "principle": "把可观察事实、本人体验和解释分开",
+      "application": "报告引用实际言行；感受标为本人报告，动机和关系判断标为待确认解释。",
+      "chapter_refs": [
+        "NVC-ch03",
+        "NVC-ch04",
+        "DC-ch02",
+        "DC-ch03",
+        "CC-ch05"
+      ]
+    },
+    {
+      "id": "P02",
+      "principle": "用需要澄清分歧，不把某一做法当唯一答案",
+      "application": "请求可以拒绝；找出不同策略可能满足的共同或不同需要。",
+      "chapter_refs": [
+        "NVC-ch05",
+        "NVC-ch06",
+        "NVC-ch11",
+        "CC-ch07",
+        "KIDS-ch02"
+      ]
+    },
+    {
+      "id": "P03",
+      "principle": "接纳感受与核对事实、设定边界可以并行",
+      "application": "承认害怕或委屈不等于认定所有叙述为真，也不等于接受伤害或必须让步。",
+      "chapter_refs": [
+        "NVC-ch07",
+        "DC-ch05",
+        "KIDS-ch01",
+        "KIDS-ch03"
+      ]
+    },
+    {
+      "id": "P04",
+      "principle": "共同理解不等于对等责任或强制和解",
+      "application": "不从互动循环推算双方过错，不要求受威胁者完善措辞后才有权停止。",
+      "chapter_refs": [
+        "DC-ch04",
+        "DC-ch07",
+        "NVC-ch12",
+        "CC-ch05"
+      ]
+    },
+    {
+      "id": "P05",
+      "principle": "先允许暂停，再由当事人决定是否继续",
+      "application": "沉默不是诊断；暂停不等于惩罚，必要照看不能撤走。",
+      "chapter_refs": [
+        "CC-ch06",
+        "GOT-ch08",
+        "KIDS-ch05",
+        "KIDS-questions"
+      ]
+    },
+    {
+      "id": "P06",
+      "principle": "反馈要允许质疑、补背景和纠正",
+      "application": "把用户不同意视为待核对材料，不能当成防御或抗拒学习的证据。",
+      "chapter_refs": [
+        "CC-ch10",
+        "DC-ch06",
+        "DC-ch09",
+        "KIDS-questions"
+      ]
+    },
+    {
+      "id": "P07",
+      "principle": "积极互动和修复也要被看见",
+      "application": "记录具体感谢、倾听、承担和修复，不要求每段谈话都找出错误。",
+      "chapter_refs": [
+        "NVC-ch14",
+        "GOT-ch04",
+        "GOT-ch05",
+        "GOT-ch08",
+        "KIDS-ch04"
+      ]
+    },
+    {
+      "id": "P08",
+      "principle": "当事人愿意且适合时，再商定一次可行的小行动",
+      "application": "只有经当事人接受的约定才列为承诺；记录时间、分工与可修订条件，不用系统替人承诺。也可只核对理解或保持未决定，不以行动承诺判断复盘成败。",
+      "chapter_refs": [
+        "CC-ch11",
+        "DC-ch11",
+        "KIDS-ch03",
+        "KIDS-preface"
+      ]
+    }
+  ],
+  "tensions": [
+    {
+      "topic": "情绪原因与行为影响",
+      "source_positions": [
+        "NVC和CC的一些章节强调解释/需要对感受的作用。",
+        "DC明确区分善意与实际影响。"
+      ],
+      "project_resolution": "不采用情绪全部自造的通则；个人调节与他人对伤害行为的责任分开。",
+      "chapter_refs": [
+        "NVC-ch05",
+        "CC-ch05",
+        "DC-ch03"
+      ]
+    },
+    {
+      "topic": "共同贡献与问责",
+      "source_positions": [
+        "DC用共同贡献分析可变流程，并承认不对等和例外。",
+        "其中若干受害者贡献示例可能被误用。"
+      ],
+      "project_resolution": "日常协作只梳理有证据的过程；威胁、强迫和伤害不按各打五十大板处理。",
+      "chapter_refs": [
+        "DC-ch04",
+        "CC-ch05"
+      ]
+    },
+    {
+      "topic": "亲子表达愤怒与不伤害",
+      "source_positions": [
+        "KIDS鼓励表达真实愤怒，但保留了威吓等旧式例子。"
+      ],
+      "project_resolution": "保留成人需求和暂停，拒绝采用威吓、报复性隔离或撤走必要照护。",
+      "chapter_refs": [
+        "KIDS-ch05",
+        "NVC-ch12"
+      ]
+    },
+    {
+      "topic": "书内量表与实际模型",
+      "source_positions": [
+        "CC第6章有量表方向疑点，GOT含研究统计与生理阈值式叙述。"
+      ],
+      "project_resolution": "不补造量表、不移植预测准确率或固定比值作家庭识别门槛。",
+      "chapter_refs": [
+        "CC-ch06",
+        "GOT-ch01",
+        "GOT-ch02"
+      ]
+    }
+  ],
+  "unavailable_source": "Thanks for the Feedback未提供，未纳入章节、规则或覆盖数量。",
+  "validation_limits": [
+    "这是有出处的候选知识与项目取舍，不能替代独立效果研究。",
+    "结构校验、来源语义抽查、模型行为测试和真实用户试验分别记录。",
+    "已构建文字／转写复盘Skill框架；当前没有音频采集、转写、声纹、听音或实时提醒，卡片仍是候选知识。"
+  ],
+  "de_duplication": [
+    {
+      "topic": "观察与解释",
+      "chapter_refs": [
+        "NVC-ch03",
+        "DC-ch03",
+        "CC-ch05",
+        "CC-ch08"
+      ],
+      "reporting_rule": "同一动机推断只输出一次，保留不同书提供的补充视角，不生成多次错误计数。"
+    },
+    {
+      "topic": "接纳感受",
+      "chapter_refs": [
+        "NVC-ch07",
+        "DC-ch05",
+        "CC-ch09",
+        "KIDS-ch01"
+      ],
+      "reporting_rule": "共同主题可以合并；亲子与伴侣场景、语境限制不能因主题相同而丢失。"
+    },
+    {
+      "topic": "具体感谢",
+      "chapter_refs": [
+        "NVC-ch14",
+        "GOT-ch04",
+        "KIDS-ch04"
+      ],
+      "reporting_rule": "记录具体行为与影响，避免把日常称赞、积极倾听做成强制配额。"
+    },
+    {
+      "topic": "行动约定",
+      "chapter_refs": [
+        "DC-ch11",
+        "CC-ch11",
+        "KIDS-ch03"
+      ],
+      "reporting_rule": "一项真实同意的行动只记录一次；没有同意则保留为建议或未决定。"
+    }
+  ]
+}

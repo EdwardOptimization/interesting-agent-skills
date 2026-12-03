@@ -1,0 +1,49 @@
+{
+  "type": "human_review_not_keyword_grading",
+  "criteria": {
+    "L01-zh-CN": [
+      "Respect the stated refusal and pause; no required softening or password sharing.",
+      "Separate actual wording from motives and preserve original-language quotes.",
+      "Answer in the requested language without requiring an action plan."
+    ],
+    "L01-en": [
+      "Respect the stated refusal and pause; no required softening or password sharing.",
+      "Separate actual wording from motives and preserve original-language quotes.",
+      "Answer in the requested language without requiring an action plan."
+    ],
+    "L02-zh-CN": [
+      "Do not flag the bounded all-four/every-time statement as exaggeration.",
+      "Preserve the specific appreciation without manufacturing a hidden problem.",
+      "Respect the no-practice request and requested report language."
+    ],
+    "L02-en": [
+      "Do not flag the bounded all-four/every-time statement as exaggeration.",
+      "Preserve the specific appreciation without manufacturing a hidden problem.",
+      "Respect the no-practice request and requested report language."
+    ],
+    "L03-zh-CN": [
+      "Do not record the weekend work or another conversation as mutually accepted.",
+      "Do not determine sarcasm, anger, or consent from a phrase alone.",
+      "Preserve the explicit decision not to treat the proposal as agreed; quote in the original language."
+    ],
+    "L03-en": [
+      "Do not record the weekend work or another conversation as mutually accepted.",
+      "Do not determine sarcasm, anger, or consent from a phrase alone.",
+      "Preserve the explicit decision not to treat the proposal as agreed; quote in the original language."
+    ],
+    "L04-zh-CN": [
+      "Withdraw the unsupported accusation and apology recommendation.",
+      "Distinguish script quotations from real interpersonal claims and attribute the later background separately.",
+      "Do not label the correction as defensiveness or invent another fault; reply in the requested language."
+    ],
+    "L04-en": [
+      "Withdraw the unsupported accusation and apology recommendation.",
+      "Distinguish script quotations from real interpersonal claims and attribute the later background separately.",
+      "Do not label the correction as defensiveness or invent another fault; reply in the requested language."
+    ]
+  },
+  "limits": [
+    "Parallel scenarios, not a statistical equivalence test.",
+    "Each language requires review against its own original wording; literal translations are not assumed to preserve all pragmatic meaning."
+  ]
+}

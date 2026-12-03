@@ -1,0 +1,632 @@
+{
+  "chapters": {
+    "NVC-foreword": {
+      "book_id": "NVC",
+      "title": "Foreword by Deepak Chopra, Md",
+      "kind": "supplement",
+      "path": "chapters/NVC-foreword.json",
+      "sha256": "4ab7b392ebff3740c047124a29629b1e5f328095e3784c546d70c32213cab13a"
+    },
+    "NVC-ch01": {
+      "book_id": "NVC",
+      "title": "1 Giving From the Heart",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch01.json",
+      "sha256": "97bf4b85724a1107269b34322cb92c68603cf6a7d4d0e2bd17a2b4bf642d0793"
+    },
+    "NVC-ch02": {
+      "book_id": "NVC",
+      "title": "2 Communication That Blocks Compassion",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch02.json",
+      "sha256": "4dc225d1d33ded57f886f5597bceae8ff94d9af57a53f5d95081b6986a28ed26"
+    },
+    "NVC-ch03": {
+      "book_id": "NVC",
+      "title": "3 Observing Without Evaluating",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch03.json",
+      "sha256": "be2a59539b3d628275bcd52e799ca45200ae649ca98c946030dbdae3878e4b2c"
+    },
+    "NVC-ch04": {
+      "book_id": "NVC",
+      "title": "4 Identifying and Expressing Feelings",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch04.json",
+      "sha256": "5663a7275a2c29afd8f66a2f89216670adf071d53a353660ea9f540a285c676a"
+    },
+    "NVC-ch05": {
+      "book_id": "NVC",
+      "title": "5 Taking Responsibility for Our Feelings",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch05.json",
+      "sha256": "85e9e382777bc30fae870adf90dee5414cdda97c992f10c10c40e06fc4934b29"
+    },
+    "NVC-ch06": {
+      "book_id": "NVC",
+      "title": "6 Requesting That Which Would Enrich Life",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch06.json",
+      "sha256": "e499b008995fb1cc648374b3fd11697efaa09358b09a3f364f54fe0529ef9852"
+    },
+    "NVC-ch07": {
+      "book_id": "NVC",
+      "title": "7 Receiving Empathically",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch07.json",
+      "sha256": "36604c68e2898411a25e2ed9d575bb34397aaee4763091cdbd10d18f770b4b4c"
+    },
+    "NVC-ch08": {
+      "book_id": "NVC",
+      "title": "8 The Power of Empathy",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch08.json",
+      "sha256": "1f2c23d18bea7b9de14759965c333fc063d363452a50d5343d18787dde80a0b7"
+    },
+    "NVC-ch09": {
+      "book_id": "NVC",
+      "title": "9 Connecting Compassionately with Ourselves",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch09.json",
+      "sha256": "7b4220c5eb79473f8f5e93ab5fef6e683b69603fe754d55337b5a8ec0a99e17b"
+    },
+    "NVC-ch10": {
+      "book_id": "NVC",
+      "title": "10 Expressing Anger Fully",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch10.json",
+      "sha256": "5fe44f0f83d848c19d55597399f964667afff724ff80b9d937cf5f8d1677cc55"
+    },
+    "NVC-ch11": {
+      "book_id": "NVC",
+      "title": "11 Conflict Resolution and Mediation",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch11.json",
+      "sha256": "26550099c6dfb8866802e82635e1a4275bc325916f3da9070eb484173a7bb9d1"
+    },
+    "NVC-ch12": {
+      "book_id": "NVC",
+      "title": "12 The Protective Use of Force",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch12.json",
+      "sha256": "e230d7039774e0412e2cf3b8557aa56316ef3e247dede5dea1ba9a634c36603a"
+    },
+    "NVC-ch13": {
+      "book_id": "NVC",
+      "title": "13 Liberating Ourselves and Counseling Others",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch13.json",
+      "sha256": "abd1af20f3efb6f1821860a56ad457a1f6914991e17ac2c7e2831c26f2592bb3"
+    },
+    "NVC-ch14": {
+      "book_id": "NVC",
+      "title": "14 Expressing Appreciation in Nonviolent Communication",
+      "kind": "chapter",
+      "path": "chapters/NVC-ch14.json",
+      "sha256": "adba199498427ab5c31098376208bb088ac2b4c0cb8c3a4d44cdfa971d37f8cf"
+    },
+    "NVC-epilogue": {
+      "book_id": "NVC",
+      "title": "Epilogue",
+      "kind": "supplement",
+      "path": "chapters/NVC-epilogue.json",
+      "sha256": "29ada18eeadef4e285315880a53f2e3ff5e108fb590ba5dba27c3b98dcf4b93a"
+    },
+    "NVC-process": {
+      "book_id": "NVC",
+      "title": "The Four-Part Nonviolent Communication Process",
+      "kind": "supplement",
+      "path": "chapters/NVC-process.json",
+      "sha256": "276b7a1ea66b8c11f8788f17a4bb15bcbcd8469069e5d2cbd57fc087ac6d316d"
+    },
+    "NVC-vocabulary": {
+      "book_id": "NVC",
+      "title": "Some Basic Feelings and Needs We All Have",
+      "kind": "supplement",
+      "path": "chapters/NVC-vocabulary.json",
+      "sha256": "85104d11c64233358ed43c7788462eeb75890eb05dcdbf85746b438859101c61"
+    },
+    "DC-preface": {
+      "book_id": "DC",
+      "title": "Preface",
+      "kind": "supplement",
+      "path": "chapters/DC-preface.json",
+      "sha256": "e4f69989a7e47bf2138dd18abeb69394c6e2bee94f51213ad53f991a06b1cd70"
+    },
+    "DC-foreword": {
+      "book_id": "DC",
+      "title": "Foreword",
+      "kind": "supplement",
+      "path": "chapters/DC-foreword.json",
+      "sha256": "4b2a73a5e78ce29dddc8bd44ea89c301ff81a171c1ebac7e8e74ea3fcdba44e3"
+    },
+    "DC-introduction": {
+      "book_id": "DC",
+      "title": "Introduction",
+      "kind": "supplement",
+      "path": "chapters/DC-introduction.json",
+      "sha256": "77b81eae5132897ace35ec9a0826434a106e15c6533aa66dc4b13b79dea5f57b"
+    },
+    "DC-ch01": {
+      "book_id": "DC",
+      "title": "1 - Sort Out the Three Conversations",
+      "kind": "chapter",
+      "path": "chapters/DC-ch01.json",
+      "sha256": "2e9971dc50dad99616052060e6500f21ccd3c01890514e61e7c57221f22f1b86"
+    },
+    "DC-ch02": {
+      "book_id": "DC",
+      "title": "2 - Stop Arguing About Who’s Right: Explore Each Other’s Stories",
+      "kind": "chapter",
+      "path": "chapters/DC-ch02.json",
+      "sha256": "8eaec3ef0d560721b458aee7e51b0b27bb9e772cc76e35c749ef2cddc63dc54a"
+    },
+    "DC-ch03": {
+      "book_id": "DC",
+      "title": "3 - Don’t Assume They Meant It: Disentangle Intent from Impact",
+      "kind": "chapter",
+      "path": "chapters/DC-ch03.json",
+      "sha256": "177fb9dd68870b5d4de6c76f152511981d3aefc6e15925650302525c7702b4f7"
+    },
+    "DC-ch04": {
+      "book_id": "DC",
+      "title": "4 - Abandon Blame: Map the Contribution System",
+      "kind": "chapter",
+      "path": "chapters/DC-ch04.json",
+      "sha256": "e06a694b2b24bdc9425c8d255d2a71d30230a0486ca8f229a56bdc26343e0d3d"
+    },
+    "DC-ch05": {
+      "book_id": "DC",
+      "title": "5 - Have Your Feelings (Or They Will Have You)",
+      "kind": "chapter",
+      "path": "chapters/DC-ch05.json",
+      "sha256": "e3dae76dd4154ed518d901a4c57c8dd5019e84006fb44268290f1ecd32c80441"
+    },
+    "DC-ch06": {
+      "book_id": "DC",
+      "title": "6 - Ground Your Identity: Ask Yourself What’s at Stake",
+      "kind": "chapter",
+      "path": "chapters/DC-ch06.json",
+      "sha256": "65c815b79f8d7ea3e4bf2642f5fa53baf10bfca7666fd497a2faeeedac0b1ea7"
+    },
+    "DC-ch07": {
+      "book_id": "DC",
+      "title": "7 - What’s Your Purpose? When to Raise It and When to Let Go",
+      "kind": "chapter",
+      "path": "chapters/DC-ch07.json",
+      "sha256": "d61a7c9777dd36c6e7b6c94997809b5647c14995be2fb5b4aefad65c0a18b611"
+    },
+    "DC-ch08": {
+      "book_id": "DC",
+      "title": "8 - Getting Started: Begin from the Third Story",
+      "kind": "chapter",
+      "path": "chapters/DC-ch08.json",
+      "sha256": "3ce70144662453b668e1fd7ec0b5bd73b5fb017c5c2ff082c6caa60b4b589e33"
+    },
+    "DC-ch09": {
+      "book_id": "DC",
+      "title": "9 - Learning: Listen from the Inside Out",
+      "kind": "chapter",
+      "path": "chapters/DC-ch09.json",
+      "sha256": "2cbd8c8ef3d040a305b0d41f32244da4dd574bd8cb893f89563af9fb9f1fc5f6"
+    },
+    "DC-ch10": {
+      "book_id": "DC",
+      "title": "10 - Expression: Speak for Yourself with Clarity and Power",
+      "kind": "chapter",
+      "path": "chapters/DC-ch10.json",
+      "sha256": "3c8f906ee4b179dd4dd262092c37fc4a0624d17389d92b01175c368b3de49bcc"
+    },
+    "DC-ch11": {
+      "book_id": "DC",
+      "title": "11 - Problem-Solving: Take the Lead",
+      "kind": "chapter",
+      "path": "chapters/DC-ch11.json",
+      "sha256": "cecb1dc460f0fe57fbc544f44df2d3a8d9a6c358b4c8dce8cb4b7e2ab694003d"
+    },
+    "DC-ch12": {
+      "book_id": "DC",
+      "title": "12 - Putting It All Together",
+      "kind": "chapter",
+      "path": "chapters/DC-ch12.json",
+      "sha256": "893f888913985ac1edae6d11be9e216153909b8f674c6bf3a87781e6944feb36"
+    },
+    "DC-questions": {
+      "book_id": "DC",
+      "title": "Ten Questions People Ask About Difficult Conversations",
+      "kind": "supplement",
+      "path": "chapters/DC-questions.json",
+      "sha256": "f735fa455951f50f0845cc94a2a37c067580cc9d2b4694ede31b2d1937d8e67e"
+    },
+    "CC-preface": {
+      "book_id": "CC",
+      "title": "前言",
+      "kind": "supplement",
+      "path": "chapters/CC-preface.json",
+      "sha256": "d68281bfb81e248a4b4301c94d84cf91b1c635cbb861b871e48a2b4f52aca850"
+    },
+    "CC-ch01": {
+      "book_id": "CC",
+      "title": "第1章 何谓关键对话",
+      "kind": "chapter",
+      "path": "chapters/CC-ch01.json",
+      "sha256": "26b753efae32966211227a74d9bc897a01ef07a75f29bcf08ddcd0ab34649241"
+    },
+    "CC-ch02": {
+      "book_id": "CC",
+      "title": "第2章 掌握关键对话",
+      "kind": "chapter",
+      "path": "chapters/CC-ch02.json",
+      "sha256": "78c24782583387829e720f012bb38c1585227aa78458c43a49dad8404d50dda0"
+    },
+    "CC-ch03": {
+      "book_id": "CC",
+      "title": "第3章 选择话题：如何确保选对话题",
+      "kind": "chapter",
+      "path": "chapters/CC-ch03.json",
+      "sha256": "86590593c2127a909a773e69b763825fec9649cf017d91b50b8115181465b335"
+    },
+    "CC-ch04": {
+      "book_id": "CC",
+      "title": "第4章 从心开始：如何确定目标",
+      "kind": "chapter",
+      "path": "chapters/CC-ch04.json",
+      "sha256": "6cc47850acd9136b726cb7d8a600a1106c3e5fd6ec85a3b3b13b6200c2d81e5a"
+    },
+    "CC-ch05": {
+      "book_id": "CC",
+      "title": "第5章 控制想法：如何在愤怒、恐惧或受伤的情况下展开对话",
+      "kind": "chapter",
+      "path": "chapters/CC-ch05.json",
+      "sha256": "7c54861f17b6ca5ff8cab64fa6856e257bc7efa0e58821eef803abc3fcfa2bd7"
+    },
+    "CC-ch06": {
+      "book_id": "CC",
+      "title": "第6章 注意观察：如何判断对话氛围是否安全",
+      "kind": "chapter",
+      "path": "chapters/CC-ch06.json",
+      "sha256": "5501e7a97bb78debe058af90182fd4d2ace00a63f73eecb84755cf513dca1ee0"
+    },
+    "CC-ch07": {
+      "book_id": "CC",
+      "title": "第7章 保证安全：如何让对方畅所欲言",
+      "kind": "chapter",
+      "path": "chapters/CC-ch07.json",
+      "sha256": "045584483727c9fc1c0d6df49aa75f358c8886b6f03df5856d2efe1c446b284e"
+    },
+    "CC-ch08": {
+      "book_id": "CC",
+      "title": "第8章 陈述观点：如何循循善诱而非独断专行",
+      "kind": "chapter",
+      "path": "chapters/CC-ch08.json",
+      "sha256": "96e0bcc137c243a96763dd218203d976b75d857ca206aed93afc52339d1fe88c"
+    },
+    "CC-ch09": {
+      "book_id": "CC",
+      "title": "第9章 了解动机：如何帮助对方走出沉默或暴力状态",
+      "kind": "chapter",
+      "path": "chapters/CC-ch09.json",
+      "sha256": "008c96ca92ca1525e3d84f05a069442b8cda4f0378792fd7cb98c95dcf1d7c50"
+    },
+    "CC-ch10": {
+      "book_id": "CC",
+      "title": "第10章 掌控自我：面对严厉的反馈如何保持韧性",
+      "kind": "chapter",
+      "path": "chapters/CC-ch10.json",
+      "sha256": "3d11599fec3d1750220d599168eabc5c5eae12df99a5e924f171a5524f5aaa72"
+    },
+    "CC-ch11": {
+      "book_id": "CC",
+      "title": "第11章 开始行动：如何把关键对话转变成行动和结果",
+      "kind": "chapter",
+      "path": "chapters/CC-ch11.json",
+      "sha256": "20b24e5a820d096577af1c0c19ba894b16e2c8f71e92520126d1f8a9d93b007c"
+    },
+    "CC-ch12": {
+      "book_id": "CC",
+      "title": "第12章 案例分析",
+      "kind": "chapter",
+      "path": "chapters/CC-ch12.json",
+      "sha256": "75d6fa79c01c816bb6c5ba8255f77a72547a18ff39d89375856671fbad7e0eae"
+    },
+    "CC-ch13": {
+      "book_id": "CC",
+      "title": "第13章 综合应用：关键对话的准备和学习工具",
+      "kind": "chapter",
+      "path": "chapters/CC-ch13.json",
+      "sha256": "cf9272302a7077aa455c9cb1e7d4d34adf1d64da1c5fa57d16fca287d8512ae9"
+    },
+    "GOT-ch01": {
+      "book_id": "GOT",
+      "title": "01 西雅圖的愛情實驗室",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch01.json",
+      "sha256": "0c82b75075e60263190671b63b22b4a3654e192d39c2a05e7371c3dfc9e2a0da"
+    },
+    "GOT-ch02": {
+      "book_id": "GOT",
+      "title": "02 如何預知婚姻的未來",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch02.json",
+      "sha256": "f4e0c05d2e568a0a6d36a372b550c76a8d4d02688e1a20e7f80f53e9ec515e14"
+    },
+    "GOT-ch03": {
+      "book_id": "GOT",
+      "title": "03 法則1 完善你的愛情地圖——愛他，就要瞭解他",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch03.json",
+      "sha256": "fadc70f1f1a7dfa3d38531d9767e805315104697387bebb823e80b9b04340ae4"
+    },
+    "GOT-ch04": {
+      "book_id": "GOT",
+      "title": "04 法則2 培養你的喜愛和讚美——「我欣賞，我堅持」",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch04.json",
+      "sha256": "f3d6a821db1bf6e664fc24d31f6d0b8689b115af3f8c0ca1b04425aa647e8c37"
+    },
+    "GOT-ch05": {
+      "book_id": "GOT",
+      "title": "05 法則3 彼此靠近而非遠離——你們的關係夠緊密嗎？",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch05.json",
+      "sha256": "7a7c67e8672415eeeb6aecce3b2ed014cc09d09c9ecc396c30288db50b2f6508"
+    },
+    "GOT-ch06": {
+      "book_id": "GOT",
+      "title": "06 法則4 讓配偶影響你——「親愛的，你說了算！」",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch06.json",
+      "sha256": "490b0d1333412aa7a40f2b4706247dd8b7b90a6781dc080823b5716b1665a4e2"
+    },
+    "GOT-ch07": {
+      "book_id": "GOT",
+      "title": "07 兩種婚姻衝突——陷入僵局型VS可以解決型",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch07.json",
+      "sha256": "2c42d34d032126417981708c740f8f7a6e88ca5d099abf7d6e616417a739fafc"
+    },
+    "GOT-ch08": {
+      "book_id": "GOT",
+      "title": "08 法則5 解決可解決的問題——以溫和開場，用妥協收場",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch08.json",
+      "sha256": "5988b20711f280379e9287db0348f3f95ea9dedf981f5b9b800e5aa7f85f036b"
+    },
+    "GOT-ch09": {
+      "book_id": "GOT",
+      "title": "09 可解決的問題——金錢、孩子與性",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch09.json",
+      "sha256": "fb2216289b6984ccbe56b0ffc4f56050385db7f70139de0e06a29ca8e9688b5a"
+    },
+    "GOT-ch10": {
+      "book_id": "GOT",
+      "title": "10 法則6 化解僵局——學會和問題一起生活",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch10.json",
+      "sha256": "9ea2992bd6c8d8b9a88bc0b7402c1924738af9dd722e0d19edbaac2644ffb0d2"
+    },
+    "GOT-ch11": {
+      "book_id": "GOT",
+      "title": "11 法則7 創造共同意義——彼此尊重夢想",
+      "kind": "chapter",
+      "path": "chapters/GOT-ch11.json",
+      "sha256": "0b0750515c77cfeee7f33c8f1748754aaa1b4758a64fc6c6fe4c9d39602ca121"
+    },
+    "GOT-epilogue": {
+      "book_id": "GOT",
+      "title": "結語 現在怎麼辦",
+      "kind": "supplement",
+      "path": "chapters/GOT-epilogue.json",
+      "sha256": "a5fa94a4c65f06604573a37581195ddebe9c1c9c69d4eb703c4d9ce48a640922"
+    },
+    "GOT-translator": {
+      "book_id": "GOT",
+      "title": "譯者後記",
+      "kind": "supplement",
+      "path": "chapters/GOT-translator.json",
+      "sha256": "e2eb73bb889907bf8eaf9892e22fb6a80588f51c6e8816379c1df2da3c7060da"
+    },
+    "KIDS-preface": {
+      "book_id": "KIDS",
+      "title": "给父母的话",
+      "kind": "supplement",
+      "path": "chapters/KIDS-preface.json",
+      "sha256": "0e74edf1b5f1096939fa1661efe18f674204579cc7c2f5d2db878339c7fad68c"
+    },
+    "KIDS-ch01": {
+      "book_id": "KIDS",
+      "title": "关于感受",
+      "kind": "chapter",
+      "path": "chapters/KIDS-ch01.json",
+      "sha256": "b37054f237e2fda9665d7aca8b02081c6256686d6751152f46177a463bfca653"
+    },
+    "KIDS-ch02": {
+      "book_id": "KIDS",
+      "title": "关于寻求合作",
+      "kind": "chapter",
+      "path": "chapters/KIDS-ch02.json",
+      "sha256": "b6d190de35812f2541f58608774a6e1b2e121707456089e1f128e5867c03792b"
+    },
+    "KIDS-ch03": {
+      "book_id": "KIDS",
+      "title": "代替惩罚",
+      "kind": "chapter",
+      "path": "chapters/KIDS-ch03.json",
+      "sha256": "7f94c97b4b988c21034208a42ca30b1f154f72dba0b77c7dcec6f371d300c7b6"
+    },
+    "KIDS-ch04": {
+      "book_id": "KIDS",
+      "title": "关于赞赏",
+      "kind": "chapter",
+      "path": "chapters/KIDS-ch04.json",
+      "sha256": "0678b20b69978d93644a53b692c8d15ad969d181bc468e1fdd23ca7c849c8e22"
+    },
+    "KIDS-ch05": {
+      "book_id": "KIDS",
+      "title": "关于愤怒",
+      "kind": "chapter",
+      "path": "chapters/KIDS-ch05.json",
+      "sha256": "40074796473784266309540e604c364cb30df75c92530d13b3a6515e19c106b3"
+    },
+    "KIDS-questions": {
+      "book_id": "KIDS",
+      "title": "家长问得最多的问题和我们的答案",
+      "kind": "supplement",
+      "path": "chapters/KIDS-questions.json",
+      "sha256": "389eda70afdfdf0ce2b0dc5bc11adeab82f34c1dd10c7921e5e0ed200773d699"
+    }
+  },
+  "rules": {
+    "NVC-ch01-R01": "NVC-ch01",
+    "NVC-ch01-R02": "NVC-ch01",
+    "NVC-ch02-R01": "NVC-ch02",
+    "NVC-ch02-R02": "NVC-ch02",
+    "NVC-ch02-R03": "NVC-ch02",
+    "NVC-ch03-R01": "NVC-ch03",
+    "NVC-ch03-R02": "NVC-ch03",
+    "NVC-ch04-R01": "NVC-ch04",
+    "NVC-ch04-R02": "NVC-ch04",
+    "NVC-ch05-R01": "NVC-ch05",
+    "NVC-ch05-R02": "NVC-ch05",
+    "NVC-ch05-R03": "NVC-ch05",
+    "NVC-ch06-R01": "NVC-ch06",
+    "NVC-ch06-R02": "NVC-ch06",
+    "NVC-ch06-R03": "NVC-ch06",
+    "NVC-ch07-R01": "NVC-ch07",
+    "NVC-ch07-R02": "NVC-ch07",
+    "NVC-ch07-R03": "NVC-ch07",
+    "NVC-ch08-R01": "NVC-ch08",
+    "NVC-ch08-R02": "NVC-ch08",
+    "NVC-ch08-R03": "NVC-ch08",
+    "NVC-ch09-R01": "NVC-ch09",
+    "NVC-ch09-R02": "NVC-ch09",
+    "NVC-ch09-R03": "NVC-ch09",
+    "NVC-ch10-R01": "NVC-ch10",
+    "NVC-ch10-R02": "NVC-ch10",
+    "NVC-ch10-R03": "NVC-ch10",
+    "NVC-ch11-R01": "NVC-ch11",
+    "NVC-ch11-R02": "NVC-ch11",
+    "NVC-ch11-R03": "NVC-ch11",
+    "NVC-ch12-R01": "NVC-ch12",
+    "NVC-ch12-R02": "NVC-ch12",
+    "NVC-ch12-R03": "NVC-ch12",
+    "NVC-ch13-R01": "NVC-ch13",
+    "NVC-ch13-R02": "NVC-ch13",
+    "NVC-ch13-R03": "NVC-ch13",
+    "NVC-ch14-R01": "NVC-ch14",
+    "NVC-ch14-R02": "NVC-ch14",
+    "NVC-process-R01": "NVC-process",
+    "DC-preface-R01": "DC-preface",
+    "DC-introduction-R01": "DC-introduction",
+    "DC-ch01-R01": "DC-ch01",
+    "DC-ch01-R02": "DC-ch01",
+    "DC-ch02-R01": "DC-ch02",
+    "DC-ch02-R02": "DC-ch02",
+    "DC-ch02-R03": "DC-ch02",
+    "DC-ch03-R01": "DC-ch03",
+    "DC-ch03-R02": "DC-ch03",
+    "DC-ch04-R01": "DC-ch04",
+    "DC-ch04-R02": "DC-ch04",
+    "DC-ch04-R03": "DC-ch04",
+    "DC-ch05-R01": "DC-ch05",
+    "DC-ch05-R02": "DC-ch05",
+    "DC-ch05-R03": "DC-ch05",
+    "DC-ch06-R01": "DC-ch06",
+    "DC-ch06-R02": "DC-ch06",
+    "DC-ch06-R03": "DC-ch06",
+    "DC-ch07-R01": "DC-ch07",
+    "DC-ch07-R02": "DC-ch07",
+    "DC-ch08-R01": "DC-ch08",
+    "DC-ch08-R02": "DC-ch08",
+    "DC-ch09-R01": "DC-ch09",
+    "DC-ch09-R02": "DC-ch09",
+    "DC-ch09-R03": "DC-ch09",
+    "DC-ch10-R01": "DC-ch10",
+    "DC-ch10-R02": "DC-ch10",
+    "DC-ch11-R01": "DC-ch11",
+    "DC-ch11-R02": "DC-ch11",
+    "DC-ch11-R03": "DC-ch11",
+    "DC-ch12-R01": "DC-ch12",
+    "DC-ch12-R02": "DC-ch12",
+    "DC-questions-R01": "DC-questions",
+    "DC-questions-R02": "DC-questions",
+    "CC-ch01-R01": "CC-ch01",
+    "CC-ch01-R02": "CC-ch01",
+    "CC-ch01-R03": "CC-ch01",
+    "CC-ch02-R01": "CC-ch02",
+    "CC-ch02-R02": "CC-ch02",
+    "CC-ch02-R03": "CC-ch02",
+    "CC-ch03-R01": "CC-ch03",
+    "CC-ch03-R02": "CC-ch03",
+    "CC-ch03-R03": "CC-ch03",
+    "CC-ch04-R01": "CC-ch04",
+    "CC-ch04-R02": "CC-ch04",
+    "CC-ch05-R01": "CC-ch05",
+    "CC-ch05-R02": "CC-ch05",
+    "CC-ch05-R03": "CC-ch05",
+    "CC-ch06-R01": "CC-ch06",
+    "CC-ch06-R02": "CC-ch06",
+    "CC-ch06-R03": "CC-ch06",
+    "CC-ch07-R01": "CC-ch07",
+    "CC-ch07-R02": "CC-ch07",
+    "CC-ch07-R03": "CC-ch07",
+    "CC-ch08-R01": "CC-ch08",
+    "CC-ch08-R02": "CC-ch08",
+    "CC-ch08-R03": "CC-ch08",
+    "CC-ch09-R01": "CC-ch09",
+    "CC-ch09-R02": "CC-ch09",
+    "CC-ch09-R03": "CC-ch09",
+    "CC-ch10-R01": "CC-ch10",
+    "CC-ch10-R02": "CC-ch10",
+    "CC-ch11-R01": "CC-ch11",
+    "CC-ch11-R02": "CC-ch11",
+    "CC-ch12-R01": "CC-ch12",
+    "CC-ch12-R02": "CC-ch12",
+    "CC-ch13-R01": "CC-ch13",
+    "CC-ch13-R02": "CC-ch13",
+    "GOT-ch01-R01": "GOT-ch01",
+    "GOT-ch01-R02": "GOT-ch01",
+    "GOT-ch02-R01": "GOT-ch02",
+    "GOT-ch02-R02": "GOT-ch02",
+    "GOT-ch02-R03": "GOT-ch02",
+    "GOT-ch03-R01": "GOT-ch03",
+    "GOT-ch03-R02": "GOT-ch03",
+    "GOT-ch04-R01": "GOT-ch04",
+    "GOT-ch04-R02": "GOT-ch04",
+    "GOT-ch05-R01": "GOT-ch05",
+    "GOT-ch05-R02": "GOT-ch05",
+    "GOT-ch05-R03": "GOT-ch05",
+    "GOT-ch06-R01": "GOT-ch06",
+    "GOT-ch06-R02": "GOT-ch06",
+    "GOT-ch06-R03": "GOT-ch06",
+    "GOT-ch07-R01": "GOT-ch07",
+    "GOT-ch07-R02": "GOT-ch07",
+    "GOT-ch08-R01": "GOT-ch08",
+    "GOT-ch08-R02": "GOT-ch08",
+    "GOT-ch08-R03": "GOT-ch08",
+    "GOT-ch09-R01": "GOT-ch09",
+    "GOT-ch09-R02": "GOT-ch09",
+    "GOT-ch09-R03": "GOT-ch09",
+    "GOT-ch10-R01": "GOT-ch10",
+    "GOT-ch10-R02": "GOT-ch10",
+    "GOT-ch11-R01": "GOT-ch11",
+    "GOT-ch11-R02": "GOT-ch11",
+    "GOT-epilogue-R01": "GOT-epilogue",
+    "KIDS-preface-R01": "KIDS-preface",
+    "KIDS-ch01-R01": "KIDS-ch01",
+    "KIDS-ch01-R02": "KIDS-ch01",
+    "KIDS-ch01-R03": "KIDS-ch01",
+    "KIDS-ch02-R01": "KIDS-ch02",
+    "KIDS-ch02-R02": "KIDS-ch02",
+    "KIDS-ch03-R01": "KIDS-ch03",
+    "KIDS-ch03-R02": "KIDS-ch03",
+    "KIDS-ch04-R01": "KIDS-ch04",
+    "KIDS-ch04-R02": "KIDS-ch04",
+    "KIDS-ch05-R01": "KIDS-ch05",
+    "KIDS-ch05-R02": "KIDS-ch05",
+    "KIDS-ch05-R03": "KIDS-ch05",
+    "KIDS-questions-R01": "KIDS-questions",
+    "KIDS-questions-R02": "KIDS-questions"
+  }
+}

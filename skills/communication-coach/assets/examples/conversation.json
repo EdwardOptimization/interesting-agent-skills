@@ -1,0 +1,12 @@
+{
+  "conversation_id": "Demo",
+  "scope": "self",
+  "target_speaker": "A",
+  "goal": "看看我对家务安排的表达",
+  "segments": [
+    {"id": "S001", "speaker": "A", "text": "你从来不管这件事，都是我在忙。"},
+    {"id": "S002", "speaker": "B", "text": "我昨天处理了采购，今天还需要做什么？"},
+    {"id": "S003", "speaker": "A", "text": "我刚才说得太绝对了。今天我想请你收一下桌子，可以吗？"},
+    {"id": "S004", "speaker": "B", "text": "可以，吃完我收。"}
+  ]
+}

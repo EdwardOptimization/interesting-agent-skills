@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L04-en",
+  "scope": "self",
+  "target_speaker": "A",
+  "goal": "Correct previous feedback using the supplied rehearsal context, in English.",
+  "source": {
+    "kind": "transcript_json",
+    "audio_reviewed": false
+  },
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "You never listen to me.",
+      "start_ms": null,
+      "end_ms": null
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "Let us do that line again.",
+      "start_ms": null,
+      "end_ms": null
+    }
+  ],
+  "available_evidence": [
+    "text"
+  ],
+  "stats": {
+    "segments": 2,
+    "known_speakers": [
+      "A",
+      "B"
+    ],
+    "segments_with_time": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "Demo",
+  "scope": "self",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "opportunity",
+      "focus_speaker": "A",
+      "evidence": [{"segment_id": "S001", "quote": "你从来不管这件事，都是我在忙。"}],
+      "observation": "这句话用“从来”概括了家务分工，但当前片段没有给出它指向的时段或事情范围。",
+      "interpretation": "你可能想强调自己的负担；这仍需要你确认，也不能凭片段判断长期分工是否公平。",
+      "needs_confirmation": ["“这件事”具体指什么，所说的时间范围是什么？"],
+      "rule_ids": ["NVC-ch03-R02"],
+      "options": ["如果想让分工更易讨论，可以保留负担感，再补充你想到的具体任务或时段；不必先证明每一次经历。"]
+    },
+    {
+      "id": "F2",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [{"segment_id": "S003", "quote": "我刚才说得太绝对了。今天我想请你收一下桌子，可以吗？"}],
+      "observation": "你修正了刚才的概括，并提出了今天的一项具体请求，给对方留下回应空间。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": ["NVC-ch06-R01"],
+      "options": []
+    }
+  ],
+  "limits": ["这是一段自拟文字示例，未听取音频，不能判断语气、音量或长期分工。", "仅关注A的表达，B的回复不在这里登记成个人行动承诺。"],
+  "actions": []
+}

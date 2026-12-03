@@ -1,0 +1,85 @@
+{
+  "id": "KIDS-preface",
+  "book_id": "KIDS",
+  "title": "给父母的话",
+  "kind": "supplement",
+  "source_summary": [
+    "本书面向想快速入门或复习亲子沟通技巧的家长；作者用讲座后短暂改善又反复的经历解释练习和温习的需要。",
+    "作者将文字、漫画、练习和配套CD结合，并希望照护者之间可以分享。",
+    "作者承认疲劳、压力和沮丧会让改变固有表达更加困难；本书没有保证技巧一次奏效。"
+  ],
+  "key_distinctions": [
+    "技巧入门与持续习惯不同",
+    "这本书的原文书名与How to Talk So Kids Will Listen不同"
+  ],
+  "application_ideas": [
+    "复盘只挑一个可练习的替代行为，随后允许重新尝试；不把反复当成人格失败。"
+  ],
+  "limitations": [
+    "CD未包含在提供的文件中，不能声称覆盖音频讲座。",
+    "讲座轶事不是效果实验。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-preface-R01",
+      "title": "把改变设成一次可重复的小练习",
+      "source_claim": "作者强调实践与温习，并指出压力下容易回到原有表达。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0003.xhtml",
+          "block_ids": [
+            "p0013",
+            "p0015",
+            "p0017",
+            "p0020",
+            "p0021"
+          ]
+        }
+      ],
+      "project_adaptation": "报告以一次小尝试结束，下一次由用户评价是否适合；不生成依从性评分。",
+      "observable_signals": [
+        "用户自述学过方法但又失控"
+      ],
+      "requires_context": [
+        "用户希望改善哪一件事",
+        "本次压力与照护支持"
+      ],
+      "do_not_infer": [
+        "不愿改变",
+        "没有爱或没有自控力"
+      ],
+      "response_options": [
+        "选一段对话，只练一次描述事实。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：我昨天又训了他，学这些是不是都白学了？",
+          "expected": "candidate",
+          "rationale": "适合把失败感转为可重复的小练习。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：这周我试了两次先听他说完，下周继续。",
+          "expected": "do_not_flag",
+          "rationale": "已有具体练习，不必把它判为问题。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：我试过了。",
+          "expected": "insufficient_context",
+          "rationale": "不知道试了什么、多久或在什么情境。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "选一个最近容易说出口的评价，写出下一次愿意尝试的一句话。",
+    "success_criteria": [
+      "动作具体",
+      "不承诺一次改变",
+      "允许根据反馈调整"
+    ]
+  }
+}

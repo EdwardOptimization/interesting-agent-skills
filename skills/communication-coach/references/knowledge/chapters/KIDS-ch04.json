@@ -1,0 +1,146 @@
+{
+  "id": "KIDS-ch04",
+  "book_id": "KIDS",
+  "title": "关于赞赏",
+  "kind": "chapter",
+  "source_summary": [
+    "作者主张用具体行为和自身体验描述赞赏，减少笼统的优秀、完美等评价。",
+    "作者认为描述可帮助孩子看到自己做过什么，并自行形成对能力的认识；这是本书的教育建议。",
+    "赞赏也可以指向已完成的部分，不必等所有任务都完成。",
+    "本节将失误作为可讨论的发现，但这种重述不能抹去真实损失或迫使孩子乐观。"
+  ],
+  "key_distinctions": [
+    "描述努力与给人格评分不同",
+    "真实欣赏与为了服从的奖励不同",
+    "看到进度不等于假装任务完成"
+  ],
+  "application_ideas": [
+    "工具主动发现具体感谢、努力和修复，避免只挑错。",
+    "让用户选择是否给夸奖增加细节，不把日常真棒判成伤害。"
+  ],
+  "limitations": [
+    "不从一个称赞词预测自信、动机或学习结果。",
+    "未发生的努力和效果不能为了正面反馈而编造。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-ch04-R01",
+      "title": "把赞赏落到具体行为与影响",
+      "source_claim": "本节建议描述看见的行为或自己的体验，而非只给笼统评价。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0012.xhtml",
+          "block_ids": [
+            "p0004",
+            "p0007",
+            "p0008",
+            "p0012",
+            "p0015"
+          ]
+        }
+      ],
+      "project_adaptation": "在真实赞赏中提取可验证的细节；给可选扩写，不做措辞纠察。",
+      "observable_signals": [
+        "夸奖只有笼统比较或绝对标签",
+        "对方对评价表示压力或不认可"
+      ],
+      "requires_context": [
+        "实际发生的动作",
+        "对方如何回应"
+      ],
+      "do_not_infer": [
+        "说聪明必定有害",
+        "听到赞赏的人必然有某种心理反应"
+      ],
+      "response_options": [
+        "你把材料按颜色分开，找起来容易多了，谢谢。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：你是全班最厉害的，以后可不能输。孩子：我怕下次考不好。",
+          "expected": "candidate",
+          "rationale": "对方明确感到压力，可改成具体肯定。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：真棒！你终于学会骑车了。孩子：我还想再骑一圈！",
+          "expected": "do_not_flag",
+          "rationale": "不能只因真棒一词认定伤害。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：真聪明。",
+          "expected": "insufficient_context",
+          "rationale": "缺少情境和接收反应，不宜批评。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch04-R02",
+      "title": "承认已经完成的部分而不抹去困难",
+      "source_claim": "作者建议描述孩子已完成的进度，并以失误讨论可学到的信息。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0012.xhtml",
+          "block_ids": [
+            "p0022",
+            "p0026",
+            "p0027",
+            "p0028",
+            "p0029",
+            "p0030",
+            "p0031",
+            "p0038"
+          ]
+        }
+      ],
+      "project_adaptation": "报告指出真实的小进展，再询问需要的支持；不把痛苦硬改成好事。",
+      "observable_signals": [
+        "任务尚未完成但已有进度",
+        "回应只概括失败或无能"
+      ],
+      "requires_context": [
+        "实际完成量",
+        "是否有损失需要先处理"
+      ],
+      "do_not_infer": [
+        "任何失误都是礼物",
+        "努力必定带来成功"
+      ],
+      "response_options": [
+        "前两步已经完成；下一步卡在哪里，需要什么帮助？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "孩子：我练了三次还是不会。家长：你就没一点进步！",
+          "expected": "candidate",
+          "rationale": "可以核对实际进度和难点。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：今天能平衡几秒了，转弯还难，要不要休息再练？",
+          "expected": "do_not_flag",
+          "rationale": "进度和困难都得到承认。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：这是好事。",
+          "expected": "insufficient_context",
+          "rationale": "无法知道在鼓励还是否认痛苦。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "针对一次真实小进步写两句描述性反馈，不能添加未观察到的努力。",
+    "success_criteria": [
+      "指出真实行为",
+      "无需与他人比较",
+      "允许困难仍然存在"
+    ]
+  }
+}

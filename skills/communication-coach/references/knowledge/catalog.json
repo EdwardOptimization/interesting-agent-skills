@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "knowledge_status": "candidate_not_behaviorally_validated",
+  "languages": {
+    "instructions": "en",
+    "knowledge_notes": "zh-CN",
+    "markdown_templates": [
+      "zh-CN",
+      "en"
+    ],
+    "evidence_quotations": "original wording, never replaced by a translation",
+    "scope": "Unicode input; target-language behavior requires model-specific evaluation"
+  },
+  "books": {
+    "NVC": {
+      "title": "非暴力沟通",
+      "original_title": "Nonviolent Communication: A Language of Life",
+      "authors": [
+        "Marshall B. Rosenberg"
+      ],
+      "language": "en",
+      "edition": "第三版，2015年9月首印；版权页ISBN 978-1-892005-28-1",
+      "limitations": [
+        "版权页ISBN为书内所印版本标识，不假定是此电子文件的独立ISBN。"
+      ],
+      "source_sha256": "08dff3ff60e246bbc54e8adbefa7e6c2ad3e8edb077b3d86500554aa2eb11fb5"
+    },
+    "DC": {
+      "title": "高难度谈话",
+      "original_title": "Difficult Conversations: How to Discuss What Matters Most",
+      "authors": [
+        "Douglas Stone",
+        "Bruce Patton",
+        "Sheila Heen"
+      ],
+      "language": "en",
+      "edition": "2010年第二版，含新增序言及Ten Questions；书内eISBN 978-1-101-49676-3",
+      "limitations": [
+        "文件元数据有第三方污染；章节内容基于书内版本信息。",
+        "第三方广告不纳入书籍知识。"
+      ],
+      "source_sha256": "cdb5426b548117ed5375f1638e95f556d4734b288d4c72ac0daf59a3a22a3da5"
+    },
+    "CC": {
+      "title": "关键对话：如何高效能沟通（原书第3版）",
+      "original_title": "Crucial Conversations: Tools for Talking When Stakes Are High, Third Edition",
+      "authors": [
+        "Joseph Grenny",
+        "Kerry Patterson",
+        "Ron McMillan",
+        "Al Switzler",
+        "Emily Gregory"
+      ],
+      "language": "zh",
+      "edition": "标题及正文对应原书第3版；此EPUB未提供可核对的完整版权页，中文出版年份和ISBN待核",
+      "limitations": [
+        "不能凭文件名确认中译本出版社、译者或出版年份。",
+        "外链图片已按源URL补取；二维码视频不在阅读范围。"
+      ],
+      "source_sha256": "dfa2a4ba17f985c95ac595ed3cc405179b73e2ebd8035de452e525d2a762e7f6"
+    },
+    "GOT": {
+      "title": "幸福的婚姻：男人与女人的长期相处之道",
+      "original_title": "The Seven Principles for Making Marriage Work",
+      "authors": [
+        "John Gottman",
+        "Nan Silver"
+      ],
+      "language": "zh",
+      "edition": "版权页：中国纸版2014年2月，浙江人民出版社；原作版权1999",
+      "limitations": [
+        "正文为繁体，版权页却指向简体授权；不能推断文件转换来源。",
+        "书内统计、性别概括未作独立研究验证，不用作预测或产品阈值。"
+      ],
+      "source_sha256": "084134a54f3bfe87d0aa0e9edad46e7d9f420883fcd37f333b6b29e314eef4dc"
+    },
+    "KIDS": {
+      "title": "如何说孩子才会听，怎么听孩子才肯说（精华版）",
+      "original_title": "How to Be the Parent You Always Wanted to Be",
+      "authors": [
+        "Adele Faber",
+        "Elaine Mazlish"
+      ],
+      "language": "zh-CN",
+      "edition": "中央编译出版社，2014年1月第一版；安燕玲译；ISBN 978-7-5117-1988-1",
+      "limitations": [
+        "与How to Talk So Kids Will Listen & Listen So Kids Will Talk是不同原作。",
+        "只覆盖此本EPUB，未提供或听取配套CD。"
+      ],
+      "source_sha256": "0cf9dc3a55275ad39f950e93e184d29216a3beef7cc37c0d03f2d0b772b49c9d"
+    }
+  },
+  "coverage": {
+    "main_chapters": 55,
+    "all_packets": 68,
+    "rules": 150,
+    "original_examples": 450
+  },
+  "source_review": {
+    "distinct_rules_reviewed": 34,
+    "distinct_chapters_reviewed": 20,
+    "issues_found": 2,
+    "issues_resolved_and_rechecked": 2,
+    "scope_limits": [
+      "不是对所有规则的独立语义认证。",
+      "原创例子标签的静态审阅不等于自动分类器评测。",
+      "未验证真实录音识别效果或干预有效性。"
+    ]
+  },
+  "provenance": "用户提供的本地EPUB逐章蒸馏；仅附版本标识、文件哈希和段落定位，不含原书正文或图片。原始材料只在源项目可核对。",
+  "capabilities": {
+    "implemented": [
+      "text_input_normalization",
+      "explicit_topic_and_chapter_lookup",
+      "quote_and_schema_validation",
+      "markdown_rendering",
+      "structural_harness"
+    ],
+    "agent_assisted": [
+      "contextual_review",
+      "optional_rephrasing",
+      "user_correction"
+    ],
+    "not_implemented": [
+      "ASR",
+      "speaker_diarization",
+      "voice_identification",
+      "audio_listening",
+      "acoustic_metrics",
+      "real_time_monitoring",
+      "automated_semantic_classifier"
+    ],
+    "script_runtime": "Python 3.10+ standard library; no network requests",
+    "model_data_boundary": "传给模型的文字进入当前会话；不能据脚本离线运行宣称端到端本地。"
+  },
+  "excluded_source": "Thanks for the Feedback未提供；KIDS只代表清单中的另一原作，不代表How to Talk So Kids Will Listen全本。"
+}

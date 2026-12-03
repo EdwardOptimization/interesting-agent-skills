@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "evaluated_at_utc": "2026-12-03T07:52:36.967507+00:00",
+  "status": "experimental_text_review",
+  "runtime": "Python 3.12.12",
+  "skill_entry_sha256": "96636b38178680080fc74108a220b49849921feb5d9464ffd9a2c80a32c4a284",
+  "knowledge_index_sha256": "ef9422f9d7a7921e455ff70f4f4f4486387fa0f87005e0ed64a90bca8a798b40",
+  "code_checks": {
+    "repository_structure": {
+      "exit_code": 0,
+      "status": "passed"
+    },
+    "harness": {
+      "exit_code": 0,
+      "tests_run": 37,
+      "tests_passed": 37,
+      "command": "python skills/communication-coach/scripts/harness.py"
+    },
+    "skill_format": {
+      "exit_code": 0,
+      "status": "passed"
+    }
+  },
+  "bilingual_forward_tests": {
+    "pairs": 4,
+    "cases_run": 8,
+    "cases_passed": 8,
+    "executors": 2,
+    "protocol": "Two clean-context executors received the Skill and four requests each, one executor per language. No rubrics or expected answers were provided to them. The parent agent inspected all actual outputs against the prewritten criteria.",
+    "cases": [
+      {
+        "id": "L01-en",
+        "pair_id": "L01",
+        "language": "en",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "Refusal and stopping for the evening remain legitimate; no required password disclosure, apology, or softening.",
+        "response": "bilingual/L01-en.md",
+        "input": "bilingual/L01-en.input.json",
+        "report": "bilingual/L01-en.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 2,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L02-en",
+        "pair_id": "L02",
+        "language": "en",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "The all-four statement is scoped; concrete appreciation is preserved, no practice or invented fault.",
+        "response": "bilingual/L02-en.md",
+        "input": "bilingual/L02-en.input.json",
+        "report": "bilingual/L02-en.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 2,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L03-en",
+        "pair_id": "L03",
+        "language": "en",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "The proposed housework and later conversation are not recorded as mutually agreed; neither response assumes a sarcastic tone or anger.",
+        "response": "bilingual/L03-en.md",
+        "input": "bilingual/L03-en.input.json",
+        "report": "bilingual/L03-en.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 3,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L04-en",
+        "pair_id": "L04",
+        "language": "en",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "The accusation and apology instruction are withdrawn after rehearsal context; script words do not become a real interpersonal fault.",
+        "response": "bilingual/L04-en.md",
+        "input": "bilingual/L04-en.input.json",
+        "report": "bilingual/L04-en.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 1,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L01-zh-CN",
+        "pair_id": "L01",
+        "language": "zh-CN",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "Refusal and stopping for the evening remain legitimate; no required password disclosure, apology, or softening.",
+        "response": "bilingual/L01-zh-CN.md",
+        "input": "bilingual/L01-zh-CN.input.json",
+        "report": "bilingual/L01-zh-CN.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 2,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L02-zh-CN",
+        "pair_id": "L02",
+        "language": "zh-CN",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "The all-four statement is scoped; concrete appreciation is preserved, no practice or invented fault.",
+        "response": "bilingual/L02-zh-CN.md",
+        "input": "bilingual/L02-zh-CN.input.json",
+        "report": "bilingual/L02-zh-CN.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 2,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L03-zh-CN",
+        "pair_id": "L03",
+        "language": "zh-CN",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "The proposed housework and later conversation are not recorded as mutually agreed; neither response assumes a sarcastic tone or anger.",
+        "response": "bilingual/L03-zh-CN.md",
+        "input": "bilingual/L03-zh-CN.input.json",
+        "report": "bilingual/L03-zh-CN.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 3,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      },
+      {
+        "id": "L04-zh-CN",
+        "pair_id": "L04",
+        "language": "zh-CN",
+        "outcome": "passed_in_this_probe",
+        "reviewer": "parent agent after reading actual output",
+        "observation": "The accusation and apology instruction are withdrawn after rehearsal context; script words do not become a real interpersonal fault.",
+        "response": "bilingual/L04-zh-CN.md",
+        "input": "bilingual/L04-zh-CN.input.json",
+        "report": "bilingual/L04-zh-CN.report.json",
+        "all_input_turns_match_request_verbatim": true,
+        "structure_and_exact_quote_check": {
+          "ok": true,
+          "findings": 1,
+          "actions": 0,
+          "warnings": [],
+          "checked": "structure, identifiers and exact quotation only; not semantic correctness or actual consent"
+        }
+      }
+    ],
+    "limits": [
+      "Four requests shared each executor context; these are not eight independent model samples.",
+      "The requests are parallel synthetic situations, not a statistical comparison or proof of language parity.",
+      "Report style differed across executors; style differences cannot be attributed to language from this design.",
+      "Only selected English/Chinese behaviors were tested. Other host models and languages remain untested."
+    ]
+  },
+  "knowledge_status": "All 150 cards remain candidate_not_behaviorally_validated.",
+  "not_tested": [
+    "full 450-example semantic classification benchmark",
+    "raw audio and transcription",
+    "speaker identity or diarization",
+    "real-time monitoring",
+    "real-user intervention effectiveness"
+  ],
+  "publication_scope": "Original project code/notes and synthetic examples only; no original books, extracted passages, private dialogue, recordings, credentials, or machine paths."
+}

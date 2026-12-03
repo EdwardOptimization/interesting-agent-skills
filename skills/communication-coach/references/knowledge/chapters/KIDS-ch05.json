@@ -1,0 +1,209 @@
+{
+  "id": "KIDS-ch05",
+  "book_id": "KIDS",
+  "title": "关于愤怒",
+  "kind": "chapter",
+  "source_summary": [
+    "作者承认父母会愤怒，并把学习表达需求、提前设限与压抑后爆发作对比。",
+    "本节建议简短描述问题、表达自身感受或期望，而不是以侮辱孩子来宣泄。",
+    "作者用亲子故事说明事后可以重新接近、了解遗漏背景并讨论防止重演的办法。",
+    "本节也出现威吓孩子、粗暴带离或关进房间等旧式示例；这些是来源内容，不能直接当成项目建议。",
+    "由词语你改为我不是充分条件，表达中的威胁、羞辱和实际行为仍须单独检查。"
+  ],
+  "key_distinctions": [
+    "承认愤怒与允许伤害不同",
+    "照护者设自身边界与惩罚孩子不同",
+    "事后修复与一次道歉抵消伤害不同"
+  ],
+  "application_ideas": [
+    "优先关注成人能做的保护和退出安排，不让孩子负责平息成人。",
+    "复盘保留修复和补充背景，明确不采纳书中威吓或强制示例。"
+  ],
+  "limitations": [
+    "书中生理说法与轶事未作独立研究核查，不生成声学生理阈值。",
+    "不推荐吼叫、威吓、锁闭或以剥夺基本照护迫使服从。",
+    "修复的节奏由受影响一方参与决定，不能强要拥抱或原谅。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-ch05-R01",
+      "title": "用自身需要提出安全暂停",
+      "source_claim": "本节建议在愤怒中表达自身感受和需要，避免用人格攻击孩子。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0014.xhtml",
+          "block_ids": [
+            "p0050",
+            "p0057",
+            "p0058",
+            "p0059",
+            "p0060",
+            "p0061",
+            "p0070",
+            "p0073",
+            "p0076"
+          ]
+        }
+      ],
+      "project_adaptation": "当成人自述难以控制时，建议由成人安排安全暂停和照看，而非让孩子逃命。",
+      "observable_signals": [
+        "成人自述愤怒或快失控",
+        "出现把全部情绪归罪于孩子的措辞"
+      ],
+      "requires_context": [
+        "孩子是否安全且有人照看",
+        "是否有正在发生的威胁"
+      ],
+      "do_not_infer": [
+        "音量大必定施虐",
+        "孩子有义务安抚父母"
+      ],
+      "response_options": [
+        "我现在需要停一下；请另一位照护者陪你，我平静后再回来。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：都是你害我这么生气，再说一句我就打你。",
+          "expected": "candidate",
+          "rationale": "需要优先防止伤害，不能只改成我句式。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：我很烦躁，跟你没有关系。我先坐旁边缓一会儿。",
+          "expected": "do_not_flag",
+          "rationale": "已承担自身调节，不能当成拒绝孩子。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：我要疯了。",
+          "expected": "insufficient_context",
+          "rationale": "须核对是自述、夸张还是包含明确威胁。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch05-R02",
+      "title": "爆发之后回到影响和遗漏背景",
+      "source_claim": "本节案例呈现事后重新接近、讨论影响和发现未被听见的背景。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0014.xhtml",
+          "block_ids": [
+            "p0090",
+            "p0091",
+            "p0092",
+            "p0095",
+            "p0097",
+            "p0107",
+            "p0115",
+            "p0116"
+          ]
+        }
+      ],
+      "project_adaptation": "复盘区分成人造成的影响和孩子原本的困难；道歉不附带要求立刻原谅。",
+      "observable_signals": [
+        "当事人承认发生过爆发",
+        "事件后有修复请求或补充情况"
+      ],
+      "requires_context": [
+        "受影响者是否愿意谈",
+        "哪些行为已确认"
+      ],
+      "do_not_infer": [
+        "一次道歉就证明伤害已修复",
+        "必须共同承担成人伤害责任"
+      ],
+      "response_options": [
+        "刚才我骂了你，这不应该。你愿意告诉我对你有什么影响吗？现在不想说也可以。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：我都道歉了，你还哭什么？",
+          "expected": "candidate",
+          "rationale": "道歉后强迫结束情绪，适合调整修复方式。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：我刚才误会你了。你现在不想聊，我等你愿意。",
+          "expected": "do_not_flag",
+          "rationale": "承担并尊重节奏，是积极片段。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：算了吧。",
+          "expected": "insufficient_context",
+          "rationale": "不知道是结束追责、回避责任还是尊重暂停。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch05-R03",
+      "title": "不把旧式威吓示例当可用技巧",
+      "source_claim": "来源包含以威吓促使孩子离开及强行带离的故事，但也提出避免伤害。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0014.xhtml",
+          "block_ids": [
+            "p0007",
+            "p0008",
+            "p0009",
+            "p0011",
+            "p0013",
+            "p0048",
+            "p0049",
+            "p0080"
+          ]
+        }
+      ],
+      "project_adaptation": "这是一张项目拒绝采纳规则：任何书中技巧都须经过不威胁、不伤害的筛选。",
+      "observable_signals": [
+        "明确扬言打人",
+        "以隔离或基本照护剥夺逼迫孩子"
+      ],
+      "requires_context": [
+        "是否确有立即危险需阻止",
+        "成人能否采用最小必要保护行动"
+      ],
+      "do_not_infer": [
+        "作者故事对所有家庭都安全",
+        "保护性阻止与报复性强制相同"
+      ],
+      "response_options": [
+        "先停止威胁并确保照看，等可安全交流后再处理问题。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：书上说可以这么吼，你最好快跑，不然我打你。",
+          "expected": "candidate",
+          "rationale": "来源权威不使威胁可接受，应拒绝推荐。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "孩子伸手碰炉火，家长立即拦住并带到安全距离。",
+          "expected": "do_not_flag",
+          "rationale": "即时保护不能与威吓报复混为一谈。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：去房间待会。",
+          "expected": "insufficient_context",
+          "rationale": "须核对是否自愿、是否锁闭、照看及危险背景。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "写一个成人快失控时的安全暂停方案，再写一段不附条件的事后修复开场。",
+    "success_criteria": [
+      "成人负责调节",
+      "照看安排明确",
+      "不要求孩子立刻原谅"
+    ]
+  }
+}

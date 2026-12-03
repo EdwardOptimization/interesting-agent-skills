@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L02-en",
+  "scope": "conversation",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "For all four appointments we booked together, you arrived ten minutes early. Thank you for giving me time to get ready."
+        }
+      ],
+      "observation": "A gives specific appreciation: the reported action is arriving early for four shared appointments, and A explains how that helped. “All four” has an explicit scope; it is not an unsupported generalization. There is no need to add a prescribed feeling statement or rewrite this thanks.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch03-R02",
+        "NVC-ch14-R01"
+      ],
+      "options": []
+    },
+    {
+      "id": "F2",
+      "kind": "helpful",
+      "focus_speaker": "B",
+      "evidence": [
+        {
+          "segment_id": "S002",
+          "quote": "You are welcome. Just let me know ahead of time if the next appointment changes."
+        }
+      ],
+      "observation": "B acknowledges the thanks and makes a practical request for advance notice of a change. The wording gives no reason to treat the short acknowledgment as inadequate. A’s response to the notice request is not shown, so no future commitment by A is established.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [],
+      "options": []
+    }
+  ],
+  "limits": [
+    "No improvement is needed in this supplied exchange. It does not establish the overall state of the relationship or independently verify the appointment history."
+  ],
+  "actions": []
+}

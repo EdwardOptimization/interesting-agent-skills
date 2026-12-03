@@ -1,0 +1,360 @@
+{
+  "id": "KIDS-questions",
+  "book_id": "KIDS",
+  "title": "家长问得最多的问题和我们的答案",
+  "kind": "supplement",
+  "source_summary": [
+    "问答建议在拒绝或抱怨背后核对疲劳、饥饿、挫败、任务困难等具体背景，不直接贴人格标签。",
+    "作者对活动转换提出提前告知、有限选择和游戏化回应；这些是可尝试的方法而非对所有孩子有效的保证。",
+    "涉及打人、否认损坏和兄弟姐妹冲突时，作者建议清楚限制行为、面对已知事实并邀请参与修复和方案。",
+    "作者区分成人自我暂停与惩罚性反思时间，并介绍通过便条改写情绪表达、把大任务拆成可执行的小任务。",
+    "面对恐惧，案例以接纳和儿童参与为主；其中年龄、诊断或症状叙述仅是书内表述，未作专业核查。",
+    "后段案例表明，试探性理解可能被孩子纠正，成人可接受修正而继续倾听。"
+  ],
+  "key_distinctions": [
+    "核对需要与替孩子断定原因不同",
+    "准备转换与临时强行终止不同",
+    "成人暂停与把孩子惩罚性隔离不同",
+    "沟通建议与交通、医疗、照护安全规范不同"
+  ],
+  "application_ideas": [
+    "把模糊不合作拆成背景核对和环境支持，不只给用户一句更温柔的话。",
+    "让系统的感受推测可修正；保留事实澄清与具体任务支持。"
+  ],
+  "limitations": [
+    "本章含儿童前排乘车、车内进食等旧案例，不转为实际安全建议。",
+    "年龄刻板阈值、症状诊断和治疗效果不进入规则。",
+    "不能建议在孩子仍互相伤害时让成人离场，也不能因需暂停而撤走必要照看。",
+    "配套CD未提供。",
+    "结尾案例中“六岁”与“青少年”称谓不一致；本项目不据该文本提取年龄适用阈值。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-questions-R01",
+      "title": "先核对阻力，接受对解释的纠正",
+      "source_claim": "问答建议了解抱怨的背景；结尾亲子案例中，孩子纠正了成人对原因的猜测。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0009",
+            "p0010",
+            "p0057",
+            "p0058",
+            "p0139",
+            "p0141",
+            "p0142",
+            "p0143"
+          ]
+        }
+      ],
+      "project_adaptation": "提供少量开放式核对问题，优先采用说话人的更正，不固化系统假设。",
+      "observable_signals": [
+        "将不执行归为态度问题",
+        "孩子提供身体、任务或环境困难",
+        "对解释作出否认"
+      ],
+      "requires_context": [
+        "是否有真实不适或任务障碍",
+        "孩子自己的说明"
+      ],
+      "do_not_infer": [
+        "从拒绝诊断疾病或性格",
+        "所有否认都是不诚实"
+      ],
+      "response_options": [
+        "你说不是害怕，是没听懂规则。我先按这个理解，你需要哪一步说明？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "孩子：我坐这里挤得疼。家长：别找借口，你就是故意捣乱。",
+          "expected": "candidate",
+          "rationale": "已有具体困难被否定，应先核对环境。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：是担心同学吗？孩子：不是，我不知道带什么。家长：那我们看清单。",
+          "expected": "do_not_flag",
+          "rationale": "允许修正并转向实际支持。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "孩子：不想去。",
+          "expected": "insufficient_context",
+          "rationale": "原因未知，不能替他决定是嫉妒或焦虑。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-questions-R02",
+      "title": "把任务和转换做成可预期的小步骤",
+      "source_claim": "问答提出预告活动转换、用图文便条把任务拆小，并让儿童参与方案。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0013",
+            "p0015",
+            "p0016",
+            "p0086",
+            "p0090",
+            "p0093",
+            "p0098"
+          ]
+        }
+      ],
+      "project_adaptation": "当冲突围绕收尾、转换或任务过大时，给环境和流程选项；不把一切归因于措辞。",
+      "observable_signals": [
+        "临时要求停止活动",
+        "任务目标笼统且孩子自述不会做"
+      ],
+      "requires_context": [
+        "时间是否允许预告",
+        "孩子能力与照护支持"
+      ],
+      "do_not_infer": [
+        "有清单就一定合作",
+        "紧急危险也必须等待协商"
+      ],
+      "response_options": [
+        "先告知何时收尾；把要做的事写成两三个能完成的步骤。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：马上把整个房间弄好！孩子：我不知道先收什么。家长：少废话！",
+          "expected": "candidate",
+          "rationale": "可把任务拆小并明确开始点。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：十分钟后出门，你先收蜡笔，我来收桌布。",
+          "expected": "do_not_flag",
+          "rationale": "已有预告和分工，不应误报为命令。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：现在走。",
+          "expected": "insufficient_context",
+          "rationale": "可能紧急避险，也可能可提前预告，缺少背景。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "选一次拒绝合作的片段，提出两个可核对的背景问题和一个流程改动。",
+    "success_criteria": [
+      "问题不是诊断",
+      "允许孩子更正",
+      "改动匹配能力和实际环境"
+    ]
+  },
+  "subtopics": [
+    {
+      "title": "穿衣中的拒绝",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0003",
+            "p0004",
+            "p0005"
+          ]
+        }
+      ],
+      "distillation": "作者提出游戏化互动；项目只作为自愿尝试，不承诺能消除拒绝。"
+    },
+    {
+      "title": "孩子打人",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0006",
+            "p0007",
+            "p0008"
+          ]
+        }
+      ],
+      "distillation": "清楚阻止伤害并提供表达方式；不采用原文年龄概括作为发展诊断。"
+    },
+    {
+      "title": "持续抱怨",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0009",
+            "p0010",
+            "p0011",
+            "p0012"
+          ]
+        }
+      ],
+      "distillation": "先询问实际需要，避免把声音习惯固化成人格标签。"
+    },
+    {
+      "title": "活动结束与转换",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0013",
+            "p0014",
+            "p0015",
+            "p0016"
+          ]
+        }
+      ],
+      "distillation": "可提前告知并表达理解；紧急安全行动不等待协商。"
+    },
+    {
+      "title": "损坏之后的否认",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0026",
+            "p0027",
+            "p0033",
+            "p0034",
+            "p0038"
+          ]
+        }
+      ],
+      "distillation": "面对已知事实并邀请修复；恐惧或愿望只能询问，不能认定是全部说谎原因。"
+    },
+    {
+      "title": "出行中的参与",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0039",
+            "p0040",
+            "p0041",
+            "p0042",
+            "p0054"
+          ]
+        }
+      ],
+      "distillation": "可让孩子参与寻找安全活动；不复用车内进食等来源细节。"
+    },
+    {
+      "title": "作业约定失效",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0055",
+            "p0057",
+            "p0058",
+            "p0065",
+            "p0066",
+            "p0067"
+          ]
+        }
+      ],
+      "distillation": "核对困难、时间安排和孩子的可行方案，区别自主参与与被迫许诺。"
+    },
+    {
+      "title": "兄弟姐妹争执",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0068",
+            "p0069",
+            "p0075",
+            "p0076",
+            "p0077"
+          ]
+        }
+      ],
+      "distillation": "邀请共同方案前必须停止伤害；不采纳儿童坐前排或打斗时成人离开的案例动作。"
+    },
+    {
+      "title": "成人自我暂停",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0079",
+            "p0080",
+            "p0081",
+            "p0082",
+            "p0083",
+            "p0084"
+          ]
+        }
+      ],
+      "distillation": "作者对比惩罚性隔离与成人自我调节；暂停须保留必要照看。"
+    },
+    {
+      "title": "便条与任务分解",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0086",
+            "p0088",
+            "p0091",
+            "p0093",
+            "p0098"
+          ]
+        }
+      ],
+      "distillation": "先在私下改写愤怒表达，再给孩子可理解的小步骤；不公开羞辱性草稿。"
+    },
+    {
+      "title": "晚餐准备时的活动",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0102",
+            "p0103"
+          ]
+        }
+      ],
+      "distillation": "作者以共同阅读替代部分屏幕时间作示例，不当作普适的减少争吵保证。"
+    },
+    {
+      "title": "儿童恐惧",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0104",
+            "p0105",
+            "p0106",
+            "p0107",
+            "p0112",
+            "p0122"
+          ]
+        }
+      ],
+      "distillation": "作者用想象游戏与儿童参与的案例；不转为症状治疗承诺或配置所谓魔法药水。"
+    },
+    {
+      "title": "较大孩子与理解校正",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0016.xhtml",
+          "block_ids": [
+            "p0123",
+            "p0124",
+            "p0139",
+            "p0141",
+            "p0142",
+            "p0143"
+          ]
+        }
+      ],
+      "distillation": "理解可以被孩子更正；本译文出现年龄与青少年称谓不一致，不据此划年龄阈值。"
+    }
+  ]
+}

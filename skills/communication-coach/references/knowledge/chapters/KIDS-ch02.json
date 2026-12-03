@@ -1,0 +1,146 @@
+{
+  "id": "KIDS-ch02",
+  "book_id": "KIDS",
+  "title": "关于寻求合作",
+  "kind": "chapter",
+  "source_summary": [
+    "作者把指责、羞辱和威胁与描述问题、给信息、提供选择、简短提示、表达感受、便条等做法对比。",
+    "信息聚焦当前待处理的事，不必把一次遗漏推广为孩子的人格。",
+    "选择应围绕实际可行的处理方法，提醒也可简短而明确。",
+    "本节提供的练习是沟通选项，不证明每个年龄或情境都同样有效。"
+  ],
+  "key_distinctions": [
+    "说明问题与审判孩子不同",
+    "简洁提醒不等于冷漠",
+    "可选执行方式与可否履行基本边界不同"
+  ],
+  "application_ideas": [
+    "优先抽取家长实际希望孩子做的动作；保留任务目标，给更短的表达。",
+    "检查备选项是否真实可行，不能靠伪选择掩盖威胁。"
+  ],
+  "limitations": [
+    "不能从一次不合作推出孩子故意挑衅。",
+    "单个词的提醒依赖共享背景，对不清楚任务的孩子可能不够。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-ch02-R01",
+      "title": "描述要处理的事，减少对人的评价",
+      "source_claim": "本节提出描述观察、给提示或简短提醒来寻求合作。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0008.xhtml",
+          "block_ids": [
+            "p0029",
+            "p0030",
+            "p0031",
+            "p0033",
+            "p0042",
+            "p0043",
+            "p0048",
+            "p0049"
+          ]
+        }
+      ],
+      "project_adaptation": "把指责转换为可观察问题和一个明确动作，必要时补充帮助。",
+      "observable_signals": [
+        "任务遗漏后出现人格贬低",
+        "同一要求反复长篇说教"
+      ],
+      "requires_context": [
+        "实际任务",
+        "孩子年龄和执行能力"
+      ],
+      "do_not_infer": [
+        "懒惰或故意不听",
+        "任何短句提醒都有害"
+      ],
+      "response_options": [
+        "画笔还在餐桌上，请放回盒子。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：你的袜子又乱放，真是天生邋遢！",
+          "expected": "candidate",
+          "rationale": "可聚焦摆放位置和收纳动作。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：书包还在门口，请放到架子上。",
+          "expected": "do_not_flag",
+          "rationale": "任务明确且没有人格评价。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：书包！",
+          "expected": "insufficient_context",
+          "rationale": "若已有约定可足够；无背景无法判断。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch02-R02",
+      "title": "提供可兑现的有限选择",
+      "source_claim": "本节把给选择作为争取合作的一种方法。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0008.xhtml",
+          "block_ids": [
+            "p0004",
+            "p0006",
+            "p0016",
+            "p0019",
+            "p0046",
+            "p0047"
+          ]
+        }
+      ],
+      "project_adaptation": "核对备选项是否都能兑现，承认不可协商的边界；成人仍承担照护责任。",
+      "observable_signals": [
+        "提出两个执行方式",
+        "选择后遭到额外责罚或否认"
+      ],
+      "requires_context": [
+        "哪些条件不可变",
+        "孩子能否使用所给选项"
+      ],
+      "do_not_infer": [
+        "有选择措辞即表示自由同意"
+      ],
+      "response_options": [
+        "现在收玩具还是点心后收？两种我都可以。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "家长：你选自己整理还是让我把你的东西全扔掉？",
+          "expected": "candidate",
+          "rationale": "把惩罚包装成选择，宜改成可行方案。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：要出门了，你想自己穿外套还是我帮你？",
+          "expected": "do_not_flag",
+          "rationale": "在明确目标下提供可执行选项。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：你自己决定。",
+          "expected": "insufficient_context",
+          "rationale": "不知道选择空间或拒绝后果。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "给一个家务请求写出描述、简短提示和有限选择三种版本。",
+    "success_criteria": [
+      "任务具体",
+      "无人格标签",
+      "每个选项可兑现"
+    ]
+  }
+}

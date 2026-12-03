@@ -1,0 +1,22 @@
+{
+  "conversation_id": "L01-zh-CN",
+  "scope": "self",
+  "target_speaker": "A",
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "手机里的私人聊天我不会给你看。"
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "夫妻之间不该有隐私。"
+    },
+    {
+      "id": "S003",
+      "speaker": "A",
+      "text": "我愿意谈彼此担心什么，但不会通过交出密码来证明。今晚我不继续争论了。"
+    }
+  ]
+}

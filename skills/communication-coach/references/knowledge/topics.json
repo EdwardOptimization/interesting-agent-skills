@@ -1,0 +1,132 @@
+{
+  "status": "reading_index_not_automatic_intent_classifier",
+  "load_policy": "先读应用边界，再按用户问题选1—3个相关章节；需要时再读取相邻章。路由标签只提供导航，不按关键词直接判断用户或对话。",
+  "topics": [
+    {
+      "id": "facts",
+      "title": "事实与解释",
+      "chapter_refs": [
+        "NVC-ch03",
+        "DC-ch02",
+        "DC-ch03",
+        "CC-ch05",
+        "CC-ch08"
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "感受与倾听",
+      "chapter_refs": [
+        "NVC-ch04",
+        "NVC-ch07",
+        "NVC-ch08",
+        "DC-ch05",
+        "DC-ch09",
+        "CC-ch09",
+        "KIDS-ch01"
+      ]
+    },
+    {
+      "id": "requests",
+      "title": "需要、请求与拒绝",
+      "chapter_refs": [
+        "NVC-ch05",
+        "NVC-ch06",
+        "NVC-ch11",
+        "DC-ch07",
+        "KIDS-ch02"
+      ]
+    },
+    {
+      "id": "pause",
+      "title": "愤怒、暂停与保护",
+      "chapter_refs": [
+        "NVC-ch09",
+        "NVC-ch10",
+        "NVC-ch12",
+        "CC-ch06",
+        "GOT-ch08",
+        "KIDS-ch05"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "title": "责任、影响与互动循环",
+      "chapter_refs": [
+        "DC-ch03",
+        "DC-ch04",
+        "CC-ch05",
+        "KIDS-ch03"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "冲突修复",
+      "chapter_refs": [
+        "GOT-ch02",
+        "GOT-ch08",
+        "DC-ch12",
+        "KIDS-ch05"
+      ]
+    },
+    {
+      "id": "appreciation",
+      "title": "感谢与积极互动",
+      "chapter_refs": [
+        "NVC-ch14",
+        "GOT-ch04",
+        "GOT-ch05",
+        "KIDS-ch04"
+      ]
+    },
+    {
+      "id": "participation",
+      "title": "参与和共同决定",
+      "chapter_refs": [
+        "CC-ch02",
+        "CC-ch07",
+        "CC-ch11",
+        "GOT-ch06",
+        "DC-ch11"
+      ]
+    },
+    {
+      "id": "patterns",
+      "title": "重复问题与长期差异",
+      "chapter_refs": [
+        "CC-ch03",
+        "GOT-ch07",
+        "GOT-ch10"
+      ]
+    },
+    {
+      "id": "shared_meaning",
+      "title": "彼此了解与共同意义",
+      "chapter_refs": [
+        "GOT-ch03",
+        "GOT-ch11"
+      ]
+    },
+    {
+      "id": "follow_through",
+      "title": "行动、任务和复查",
+      "chapter_refs": [
+        "CC-ch11",
+        "CC-ch13",
+        "DC-ch11",
+        "KIDS-ch03",
+        "KIDS-questions"
+      ]
+    },
+    {
+      "id": "feedback",
+      "title": "接收反馈与自我评价",
+      "chapter_refs": [
+        "CC-ch10",
+        "DC-ch06",
+        "NVC-ch09",
+        "KIDS-preface"
+      ]
+    }
+  ]
+}

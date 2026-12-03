@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "DemoEn",
+  "scope": "self",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "opportunity",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "You never help with this. I'm doing everything."
+        }
+      ],
+      "observation": "The statement uses “never” to summarize a division of work without specifying the task or period in this excerpt.",
+      "interpretation": "You may be trying to convey your workload; that is a possibility for you to confirm, not evidence about the long-term fairness of the arrangement.",
+      "needs_confirmation": [
+        "Which task and time period does “this” refer to?"
+      ],
+      "rule_ids": [
+        "NVC-ch03-R02"
+      ],
+      "options": [
+        "If useful, keep the concern about workload and add a specific task or period; you do not have to prove every past experience first."
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S003",
+          "quote": "I put that too broadly. Could you clear the table today?"
+        }
+      ],
+      "observation": "You corrected your broad statement and made a specific request about today, leaving room for a response.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch06-R01"
+      ],
+      "options": []
+    }
+  ],
+  "limits": [
+    "Synthetic text example; no audio was reviewed, so tone, loudness, and the long-term division of work remain unknown.",
+    "The review focuses on A; it does not register a commitment on behalf of B."
+  ],
+  "actions": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L01-en",
+  "scope": "self",
+  "target_speaker": "A",
+  "goal": "Review my wording as A in English.",
+  "source": {
+    "kind": "transcript_json",
+    "audio_reviewed": false
+  },
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "I will not show you my private phone conversations.",
+      "start_ms": null,
+      "end_ms": null
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "Married people should not have privacy from each other.",
+      "start_ms": null,
+      "end_ms": null
+    },
+    {
+      "id": "S003",
+      "speaker": "A",
+      "text": "I am willing to talk about what concerns us, but I will not hand over my password as proof. I am ending this argument for tonight.",
+      "start_ms": null,
+      "end_ms": null
+    }
+  ],
+  "available_evidence": [
+    "text"
+  ],
+  "stats": {
+    "segments": 3,
+    "known_speakers": [
+      "A",
+      "B"
+    ],
+    "segments_with_time": 0
+  }
+}

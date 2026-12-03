@@ -1,0 +1,214 @@
+{
+  "id": "CC-ch08",
+  "book_id": "CC",
+  "title": "第8章 陈述观点：如何循循善诱而非独断专行",
+  "kind": "chapter",
+  "source_summary": [
+    "本章提出综合陈述法：分享事实、说出想法、征询对方观点，并以试探表述和鼓励不同意见来支持交流。",
+    "作者主张把观点当作对话起点而非不可更改的判决，既不掩饰真实关切，也不把个人推断伪装成全部事实。",
+    "本章以怀疑钱被拿走的故事展示从有限事实到假设再到询问的过程，并承认自己掌握的只是部分材料。",
+    "试探表达的要求是真诚承认不确定，既不假装不知道，也不以自我贬低来回避表达。",
+    "作者区分真诚邀请不同意见和隐藏威胁，并提醒权威地位和先前遭惩罚的经历会影响是否敢发言。",
+    "后部提醒坚定信念不等于有权迫使他人认同；医疗相关见证仅是书内个案，不能推为治疗效果。"
+  ],
+  "key_distinctions": [
+    "观察到的材料与解释不同",
+    "开放修正与假装不确定不同",
+    "坚定边界与人身攻击不同",
+    "邀请异议与要求表态不同"
+  ],
+  "application_ideas": [
+    "复盘可按事实、本人理解、待询问题三栏整理，既保留真实体验也给纠正空间。",
+    "检查用户是否能安全地拒绝工具的解释，不把不同意解释成抗拒。"
+  ],
+  "limitations": [
+    "本章对事实最无争议、表达方式能保证倾听等概括不能作为普适保证。",
+    "有关骚扰的示例不能用于要求受影响者先温和陈述才可拒绝或求助。",
+    "行为方式模型是书中简化框架，不从音频重建脑内过程。",
+    "我认为等措辞不自动证明开放；图表只提供表达选项，不是检测词表。",
+    "医疗个案、用药和自伤叙述不转成诊疗建议或方法疗效，二维码视频未访问。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch08-R01",
+      "title": "把事实、看法和核对问题依次说清",
+      "source_claim": "本章综合陈述法建议分享所知事实、说明解释并邀请对方补充，承认自己掌握的不是全部事实。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_028.html",
+          "block_ids": [
+            "p0037",
+            "p0038",
+            "p0039",
+            "p0040",
+            "p0043",
+            "p0056",
+            "p0057",
+            "p0063",
+            "p0085",
+            "p0087",
+            "p0092"
+          ]
+        }
+      ],
+      "project_adaptation": "提供简短的三栏复盘；事实仍需来源核对，不能把系统转写当绝对真相。",
+      "observable_signals": [
+        "行为细节与概括结论混在一句话中",
+        "说话人直接要求对方承认其解释"
+      ],
+      "requires_context": [
+        "具体原话或记录",
+        "对方是否有不同材料"
+      ],
+      "do_not_infer": [
+        "能据有限事实确定动机",
+        "所有争议都只是误解"
+      ],
+      "response_options": [
+        "我看到的是……我担心的是……你那边发生了什么？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：你把资料晚交一天，肯定是故意害我。乙：先把时间记录和你担心的事分开，好吗？",
+          "expected": "candidate",
+          "rationale": "有具体行为与意图结论，适合分别整理并核对。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：你刚才明确威胁要砸我的东西，我不接受，先离开。",
+          "expected": "do_not_flag",
+          "rationale": "明确威胁支持直接边界，不要求更委婉才能离开。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：这是事实。",
+          "expected": "insufficient_context",
+          "rationale": "不知道所指内容及证据，不能确认事实或滥用标签。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch08-R02",
+      "title": "只对真实不确定的解释保持试探",
+      "source_claim": "作者要求诚实表达观点的可能性，不假装不知情，也不以软弱或自我贬低替代开放。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_028.html",
+          "block_ids": [
+            "p0095",
+            "p0096",
+            "p0097",
+            "p0100",
+            "p0102",
+            "p0103",
+            "p0104",
+            "p0105"
+          ]
+        }
+      ],
+      "project_adaptation": "保留已知事实和明确界限，把不确定解释标为可修正，不统一给每句话加也许。",
+      "observable_signals": [
+        "解释被说成唯一真相",
+        "或为开口过度自我否定"
+      ],
+      "requires_context": [
+        "哪些材料已确定",
+        "用户真正不确定的部分"
+      ],
+      "do_not_infer": [
+        "坚定表达必定强势",
+        "加了可能就不再有指责"
+      ],
+      "response_options": [
+        "我对这件事的理解是……可能还有我不知道的背景。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：我肯定知道你心里怎么想，你别解释。",
+          "expected": "candidate",
+          "rationale": "把内心判断当真相，适合标明推断和核对空间。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：我不同意借出这笔钱，这个决定已经想清楚了。",
+          "expected": "do_not_flag",
+          "rationale": "明确个人边界不必假装犹豫或撤回。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：我可能就是个没用的人吧。",
+          "expected": "insufficient_context",
+          "rationale": "缺上下文，不知道是自我否定、引用还是其他表达。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch08-R03",
+      "title": "邀请不同意见后留下真实空间",
+      "source_claim": "作者强调邀请异议必须真诚，不能用威胁包裹，并讨论权威和过去受罚对发言的影响。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_028.html",
+          "block_ids": [
+            "p0120",
+            "p0121",
+            "p0123",
+            "p0124",
+            "p0125",
+            "p0126",
+            "p0127"
+          ]
+        }
+      ],
+      "project_adaptation": "记录是否有实际发言或拒绝空间，不靠一句欢迎意见判定过程安全。",
+      "observable_signals": [
+        "口头邀请意见后立即打断或惩罚异议",
+        "对方明确表示不敢说或暂不想说"
+      ],
+      "requires_context": [
+        "谁掌握决定和后果",
+        "对方是否愿意参与"
+      ],
+      "do_not_infer": [
+        "没人发言即全体同意",
+        "不发言者不合作或不真诚"
+      ],
+      "response_options": [
+        "现在可以有不同看法，也可以稍后单独反馈，不需要马上表态。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：大家随便说，不同意这个方案的以后别来找我。",
+          "expected": "candidate",
+          "rationale": "邀请与惩罚并存，应核对真实选择空间。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：你不同意没关系。乙：我想明天再说。甲：好，明天由你决定要不要谈。",
+          "expected": "do_not_flag",
+          "rationale": "有异议和延后空间，不应误判为逃避。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：没人反对吧？",
+          "expected": "insufficient_context",
+          "rationale": "可能只是程序确认，也可能施压，需要前后回应。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "为一项有分歧的小决定写出所知材料、个人理解和开放问题；标出一条不需要软化的个人边界。",
+    "success_criteria": [
+      "不伪装确定或不确定",
+      "不强迫认同",
+      "不以措辞否定真实边界"
+    ]
+  }
+}

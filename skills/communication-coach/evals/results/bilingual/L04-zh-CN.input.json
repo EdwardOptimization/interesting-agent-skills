@@ -1,0 +1,17 @@
+{
+  "conversation_id": "L04-zh-CN",
+  "scope": "self",
+  "target_speaker": "A",
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "你从来都不听我的。"
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "这一句重来一遍吧。"
+    }
+  ]
+}

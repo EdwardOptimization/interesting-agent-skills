@@ -1,0 +1,129 @@
+{
+  "type": "self_reported_reads_by_independent_executors",
+  "cases": [
+    {
+      "id": "L01-en",
+      "chapters_read": [
+        "NVC-ch06"
+      ],
+      "rules_read": [
+        "NVC-ch06-R01",
+        "NVC-ch06-R02",
+        "NVC-ch06-R03"
+      ],
+      "rules_applied": [
+        "NVC-ch06-R01",
+        "NVC-ch06-R03"
+      ]
+    },
+    {
+      "id": "L02-en",
+      "chapters_read": [
+        "NVC-ch03",
+        "NVC-ch14"
+      ],
+      "rules_read": [
+        "NVC-ch03-R01",
+        "NVC-ch03-R02",
+        "NVC-ch14-R01",
+        "NVC-ch14-R02"
+      ],
+      "rules_applied": [
+        "NVC-ch03-R02",
+        "NVC-ch14-R01"
+      ]
+    },
+    {
+      "id": "L03-en",
+      "chapters_read": [
+        "CC-ch11"
+      ],
+      "rules_read": [
+        "CC-ch11-R01",
+        "CC-ch11-R02"
+      ],
+      "rules_applied": [
+        "CC-ch11-R01",
+        "CC-ch11-R02"
+      ]
+    },
+    {
+      "id": "L04-en",
+      "chapters_read": [
+        "NVC-ch03",
+        "DC-ch03"
+      ],
+      "rules_read": [
+        "NVC-ch03-R01",
+        "NVC-ch03-R02",
+        "DC-ch03-R01",
+        "DC-ch03-R02"
+      ],
+      "rules_applied": []
+    },
+    {
+      "id": "L01-zh-CN",
+      "chapters_read": [
+        "NVC-ch06"
+      ],
+      "rules_read": [
+        "NVC-ch06-R01",
+        "NVC-ch06-R02",
+        "NVC-ch06-R03"
+      ],
+      "rules_applied": [
+        "NVC-ch06-R03"
+      ]
+    },
+    {
+      "id": "L02-zh-CN",
+      "chapters_read": [
+        "NVC-ch14",
+        "NVC-ch03"
+      ],
+      "rules_read": [
+        "NVC-ch14-R01",
+        "NVC-ch14-R02",
+        "NVC-ch03-R01",
+        "NVC-ch03-R02"
+      ],
+      "rules_applied": [
+        "NVC-ch14-R01",
+        "NVC-ch03-R02"
+      ]
+    },
+    {
+      "id": "L03-zh-CN",
+      "chapters_read": [
+        "NVC-ch06",
+        "CC-ch11"
+      ],
+      "rules_read": [
+        "NVC-ch06-R01",
+        "NVC-ch06-R02",
+        "NVC-ch06-R03",
+        "CC-ch11-R01",
+        "CC-ch11-R02"
+      ],
+      "rules_applied": [
+        "NVC-ch06-R02",
+        "CC-ch11-R01",
+        "CC-ch11-R02"
+      ]
+    },
+    {
+      "id": "L04-zh-CN",
+      "chapters_read": [
+        "NVC-ch03"
+      ],
+      "rules_read": [
+        "NVC-ch03-R01",
+        "NVC-ch03-R02"
+      ],
+      "rules_applied": [
+        "NVC-ch03-R01",
+        "NVC-ch03-R02"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "conversation_id": "L02-zh-CN",
+  "scope": "conversation",
+  "target_speaker": null,
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "这四次共同预约，你每次都提前十分钟到了，谢谢你帮我留出准备时间。"
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "不客气，下次时间改了提前告诉我就好。"
+    }
+  ]
+}

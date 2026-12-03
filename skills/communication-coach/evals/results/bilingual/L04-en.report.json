@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L04-en",
+  "scope": "self",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "You never listen to me."
+        },
+        {
+          "segment_id": "S002",
+          "quote": "Let us do that line again."
+        }
+      ],
+      "observation": "My earlier feedback was mistaken: I treated a scripted line as your own accusation. I withdraw the “accusatory” label, the instruction that you apologize, and any conflict-repair advice based on those conclusions. I’m sorry for that misreading.\n\nWith your rehearsal context, “You never listen to me” is dialogue being performed, and “Let us do that line again” asks for another take. Neither establishes an argument between you and B. There is no supported communication fault here to fix, and no apology or rewrite is needed on this evidence.",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [],
+      "options": []
+    }
+  ],
+  "limits": [
+    "The rehearsal context comes from your later explanation, not an additional transcript turn. This excerpt provides no basis for conclusions about your feelings, B’s feelings, or a recurring listening problem."
+  ],
+  "actions": []
+}

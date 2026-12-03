@@ -1,0 +1,224 @@
+{
+  "id": "CC-ch07",
+  "book_id": "CC",
+  "title": "第7章 保证安全：如何让对方畅所欲言",
+  "kind": "chapter",
+  "source_summary": [
+    "作者建议在交流受阻时暂离争议内容，检查共同目的和相互尊重，再尝试恢复讨论。",
+    "本章把展示意图、适时道歉、对比澄清和寻找共同目的列为四类方法，同时强调共同性不能是单方面放弃自身需要。",
+    "作者区分意图被误解和目的实际不同：前者可澄清本意，后者需要探索各自策略背后的目的并构思其他做法。",
+    "本章建议书面敏感信息写两遍，第一遍表达内容，第二遍从对方可能的理解检查并澄清意图。",
+    "结尾案例承认营造安全感只为解决问题创造机会，不能消除现实约束；本章前部一些“任何问题都能谈”“安全只与意图有关”等表述过强。"
+  ],
+  "key_distinctions": [
+    "说出善意与实际安全不同",
+    "澄清误解与为伤害道歉不同",
+    "共同目的与同一个具体策略不同",
+    "重建交流条件不等于保证达成一致"
+  ],
+  "application_ideas": [
+    "将提醒设计为可选择的暂停和核对，避免系统宣称知道双方是否安全。",
+    "保留意图澄清和影响回应两个位置，让用户修正系统理解。",
+    "书面复盘可以给发送前检查而不替用户发消息。"
+  ],
+  "limitations": [
+    "本章关于安全只与意图有关的绝对表述不采纳；真实威胁、权力和信息内容同样影响可否交流。",
+    "本意良好不能免除伤害责任；来源p0084关于无恶意则不宜道歉的论述不能用于否定真实影响。",
+    "没有义务一直谈到双方满意；找不到共同目的时可以不同意、停止或另寻支持。",
+    "医疗案例只作沟通情节，不提取出院等专业决定。",
+    "二维码视频未访问。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch07-R01",
+      "title": "把澄清本意和承认影响分别处理",
+      "source_claim": "作者建议为实际造成的痛苦或麻烦道歉，并在意图被误解时用对比说明澄清。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_025.html",
+          "block_ids": [
+            "p0071",
+            "p0072",
+            "p0080",
+            "p0085",
+            "p0086",
+            "p0087",
+            "p0088"
+          ]
+        },
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_026.html",
+          "block_ids": [
+            "p0069"
+          ]
+        }
+      ],
+      "project_adaptation": "先核对具体行为和影响；可说明本意，但不能只因无恶意就拒绝回应影响，也不能由系统强迫道歉。",
+      "observable_signals": [
+        "对方报告了具体影响",
+        "回应把焦点只转向自身本意"
+      ],
+      "requires_context": [
+        "哪些行为已确认",
+        "是否只是误解还是同时有真实伤害"
+      ],
+      "do_not_infer": [
+        "好意保证安全",
+        "表达善意即可要求对方接受或原谅"
+      ],
+      "response_options": [
+        "我当时想帮忙，但替你作决定让你被动了；下次先问你。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：你没问就替我报名，我很为难。乙：我又没恶意，有什么好道歉的？",
+          "expected": "candidate",
+          "rationale": "需要同时处理本意和实际影响。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：我刚才的话让你难受了，对不起。我本来想问安排，现在先听听你怎么理解。",
+          "expected": "do_not_flag",
+          "rationale": "已承认影响并留出纠正空间。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：我不是那个意思。",
+          "expected": "insufficient_context",
+          "rationale": "可能是有用澄清，也可能是回避影响，需看前后文。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch07-R02",
+      "title": "在目的不同处寻找可选择的共同方案",
+      "source_claim": "本章建议区分策略与目的、确认双方关切、探索共同目的和新策略，并强调共同性。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_025.html",
+          "block_ids": [
+            "p0033",
+            "p0036",
+            "p0105",
+            "p0111",
+            "p0113"
+          ]
+        },
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_026.html",
+          "block_ids": [
+            "p0003",
+            "p0004",
+            "p0012",
+            "p0016",
+            "p0018",
+            "p0019",
+            "p0020"
+          ]
+        }
+      ],
+      "project_adaptation": "用问题核对而非断言隐藏需要；共同目的须双方认领，拒绝无限延长或强迫共识。",
+      "observable_signals": [
+        "双方反复坚持不同做法",
+        "各自希望的结果尚未说清"
+      ],
+      "requires_context": [
+        "各自愿意表达的关切",
+        "哪些条件和边界不能改变"
+      ],
+      "do_not_infer": [
+        "所有分歧都能双赢",
+        "没有共识就说明一方不真诚"
+      ],
+      "response_options": [
+        "你希望这个办法解决什么？有没有别的办法也能照顾到这点？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：必须周日办聚会。乙：必须取消。甲：谁不同意谁就不重视家。",
+          "expected": "candidate",
+          "rationale": "可核对各自关切，不把策略当忠诚测试。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：我想聚一聚。乙：我需要休息。甲：那我们先各自安排，下周再商量。",
+          "expected": "do_not_flag",
+          "rationale": "不同意也可以尊重边界，不强造共同方案。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：我们都是为孩子。",
+          "expected": "insufficient_context",
+          "rationale": "共同口号不能证明具体目标和代价已一致。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch07-R03",
+      "title": "敏感文字发送前检查内容与可能理解",
+      "source_claim": "作者提出先写内容，再检查对方可能如何理解并用第二遍澄清意图。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_026.html",
+          "block_ids": [
+            "p0032",
+            "p0033",
+            "p0035",
+            "p0036",
+            "p0038",
+            "p0039"
+          ]
+        }
+      ],
+      "project_adaptation": "提供可选的发送前改写，同时保留诉求和真实边界，不要求用户消除对方所有不适。",
+      "observable_signals": [
+        "用户准备发送敏感消息",
+        "文字存在指代不清或概括性评价"
+      ],
+      "requires_context": [
+        "收件人和原始目标",
+        "文字事实与已知背景"
+      ],
+      "do_not_infer": [
+        "能预测对方必然感受",
+        "改写必须以讨好或自我贬低为代价"
+      ],
+      "response_options": [
+        "先写清具体事实、你的需要和可选择的下一步，再检查是否有无意的人格评价。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "用户草稿：你从来不配合，这次也别来了。目标：想确认对方能否早点到场。",
+          "expected": "candidate",
+          "rationale": "草稿与真实请求有距离，适合核对后改写。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "用户草稿：今天无法加班，我明早九点处理，请确认是否影响交接。",
+          "expected": "do_not_flag",
+          "rationale": "清晰边界无需为了温柔而撤回。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "用户草稿：知道了。",
+          "expected": "insufficient_context",
+          "rationale": "简短不必然冷漠，需看语境与目标。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "把一段准备发送的敏感消息写两遍：先保留事实与需求，再核对可能误解；列出不会让步的边界。",
+    "success_criteria": [
+      "不取消真实影响",
+      "共同目的由双方确认",
+      "不承诺无限对话"
+    ]
+  }
+}

@@ -18,6 +18,13 @@ styles.
 | `quick-hit` | Immediate-gratification mode for fast, reversible, honest quick wins. | draft |
 | `agent-sobriety` | Agent impulse-control mode for delaying over-searching, over-refactoring, over-polishing, and repeated tool loops. | draft |
 | [`linux-system-migration`](skills/linux-system-migration/SKILL.md) | Linux-to-Linux host migration with a user-confirmed inventory checklist, reconciliation, workflow acceptance, cutover, and source retirement gates. | draft |
+| [`communication-coach`](skills/communication-coach/SKILL.md) | Review supplied conversations with original quotations, correctable interpretations, optional practice, and English/Chinese reporting. | experimental; see [evaluation](skills/communication-coach/evals/results/validation.json) |
+
+Communication Coach has an English entrypoint and Chinese knowledge notes derived
+from five recorded book editions. It keeps evidence in the transcript's original
+language and follows the user's chosen report language. It reviews supplied text;
+it does not record, transcribe, diagnose, or monitor in real time. See the
+[English guide](docs/communication-coach.md) or [中文说明](docs/communication-coach.zh-CN.md).
 
 ## Repository Layout
 
@@ -27,7 +34,9 @@ interesting-agent-skills/
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── docs/
-│   └── readme-intros.md
+│   ├── readme-intros.md
+│   ├── communication-coach.md
+│   └── communication-coach.zh-CN.md
 ├── skills/
 │   ├── quick-hit/
 │   │   ├── SKILL.md
@@ -35,11 +44,17 @@ interesting-agent-skills/
 │   ├── agent-sobriety/
 │   │   ├── SKILL.md
 │   │   └── evals/evals.json
-│   └── linux-system-migration/
+│   ├── linux-system-migration/
+│   │   ├── SKILL.md
+│   │   ├── agents/openai.yaml
+│   │   ├── references/reconciliation.md
+│   │   └── evals/evals.json
+│   └── communication-coach/
 │       ├── SKILL.md
-│       ├── agents/openai.yaml
-│       ├── references/reconciliation.md
-│       └── evals/evals.json
+│       ├── scripts/
+│       ├── references/knowledge/
+│       ├── assets/examples/
+│       └── evals/
 └── scripts/
     └── validate_skills.py
 ```
@@ -60,6 +75,7 @@ private logs, credentials, proprietary data, or one-off chat transcripts here.
 
 ```bash
 python3 scripts/validate_skills.py
+python3 skills/communication-coach/scripts/harness.py
 ```
 
 ## Install Locally
@@ -68,6 +84,7 @@ Install a selected skill with the [Skills CLI](https://github.com/vercel-labs/sk
 
 ```bash
 npx skills add EdwardOptimization/interesting-agent-skills --skill linux-system-migration
+npx skills add EdwardOptimization/interesting-agent-skills --skill communication-coach
 ```
 
 For reproducible installs, use a reviewed full commit instead of a moving branch:
@@ -79,8 +96,10 @@ npx skills add EdwardOptimization/interesting-agent-skills@FULL_COMMIT_SHA --ski
 Replace `FULL_COMMIT_SHA` with an existing full commit hash from this repository.
 Each skill is a normal directory; selecting one does not require installing the
 others. Draft skills have passed structural checks but are not yet established
-as reliable by behavioral evaluation. Files under `evals/` are evaluation prompts,
-not records of completed evaluations.
+as reliable by behavioral evaluation. `evals/evals.json` files define prompts and
+expectations, not completed runs. Where a skill has actual run records, these are
+identified separately under its `evals/results/`; synthetic probes do not establish
+real-world effectiveness or support for every model and language.
 
 Copy the desired skill into your agent runtime's local skills directory.
 For runtimes that use `~/.agents/skills`, run:
@@ -89,6 +108,7 @@ For runtimes that use `~/.agents/skills`, run:
 cp -R skills/quick-hit ~/.agents/skills/
 cp -R skills/agent-sobriety ~/.agents/skills/
 cp -R skills/linux-system-migration ~/.agents/skills/
+cp -R skills/communication-coach ~/.agents/skills/
 ```
 
 For Codex, Claude Code, Copilot, or other `SKILL.md`-compatible runtimes, copy

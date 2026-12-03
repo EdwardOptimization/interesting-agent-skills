@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L02-en",
+  "scope": "conversation",
+  "target_speaker": null,
+  "goal": "Review the exchange in English without assigning practice.",
+  "source": {
+    "kind": "transcript_json",
+    "audio_reviewed": false
+  },
+  "segments": [
+    {
+      "id": "S001",
+      "speaker": "A",
+      "text": "For all four appointments we booked together, you arrived ten minutes early. Thank you for giving me time to get ready.",
+      "start_ms": null,
+      "end_ms": null
+    },
+    {
+      "id": "S002",
+      "speaker": "B",
+      "text": "You are welcome. Just let me know ahead of time if the next appointment changes.",
+      "start_ms": null,
+      "end_ms": null
+    }
+  ],
+  "available_evidence": [
+    "text"
+  ],
+  "stats": {
+    "segments": 2,
+    "known_speakers": [
+      "A",
+      "B"
+    ],
+    "segments_with_time": 0
+  }
+}

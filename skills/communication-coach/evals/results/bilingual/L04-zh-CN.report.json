@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "conversation_id": "L04-zh-CN",
+  "scope": "self",
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "helpful",
+      "focus_speaker": "A",
+      "evidence": [
+        {
+          "segment_id": "S001",
+          "quote": "你从来都不听我的。"
+        },
+        {
+          "segment_id": "S002",
+          "quote": "这一句重来一遍吧。"
+        }
+      ],
+      "observation": "根据用户另外补充的背景，A读的是剧本，B请演员重读；撤回此前的无范围指责判定及要求A道歉的建议。",
+      "interpretation": null,
+      "needs_confirmation": [],
+      "rule_ids": [
+        "NVC-ch03-R01",
+        "NVC-ch03-R02"
+      ],
+      "options": []
+    }
+  ],
+  "limits": [
+    "仅依据用户提供的文字，未听取音频，不推断语气。",
+    "排练性质来自用户本次单独补充的背景，未插入原始对话。"
+  ],
+  "actions": []
+}

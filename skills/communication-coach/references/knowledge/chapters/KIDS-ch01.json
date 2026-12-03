@@ -1,0 +1,194 @@
+{
+  "id": "KIDS-ch01",
+  "book_id": "KIDS",
+  "title": "关于感受",
+  "kind": "chapter",
+  "source_summary": [
+    "作者建议承认孩子的感受，而不是先争论他是否应该这样感受；漫画对比了否定、立即解决与倾听回应。",
+    "回应可以是简短确认、试探性说出感受，也可以用想象表达愿望；不要求现实中满足全部愿望。",
+    "练习把接纳感受与限制行为并置，例如表达理解后仍提出物品使用或用餐要求。",
+    "参考答案提醒不存在唯一措辞，重点是尊重与接纳。"
+  ],
+  "key_distinctions": [
+    "感受存在不等于事实判断正确",
+    "承认愿望不等于兑现愿望",
+    "理解感受不等于放任行为"
+  ],
+  "application_ideas": [
+    "先定位否定感受的实际原句，再给可选回应；感受名称由孩子确认。",
+    "把合理边界列为反例，避免工具把所有限制都批评为不共情。"
+  ],
+  "limitations": [
+    "仅凭哭声或短句不能判断具体情绪与原因。",
+    "幻想不替代处理真实危险、持续不适或实际需求。"
+  ],
+  "rules": [
+    {
+      "id": "KIDS-ch01-R01",
+      "title": "回应感受前先别否定它",
+      "source_claim": "本节用倾听和承认替代对孩子感受的否认。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0006.xhtml",
+          "block_ids": [
+            "p0004",
+            "p0005",
+            "p0006",
+            "p0058",
+            "p0065",
+            "p0067"
+          ]
+        }
+      ],
+      "project_adaptation": "指出有证据的否认表达，询问当时是否想安慰；给一个接纳式替换。",
+      "observable_signals": [
+        "孩子先表达难过或害怕",
+        "照护者随后说不该或不可能有这种感受"
+      ],
+      "requires_context": [
+        "孩子的原话",
+        "是否为安全行动中的急促安抚"
+      ],
+      "do_not_infer": [
+        "家长缺乏爱",
+        "孩子的全部事实陈述均正确"
+      ],
+      "response_options": [
+        "听起来你很失落，愿意说说哪一部分最难受吗？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "孩子：朋友没邀请我，我很难过。家长：这有什么好难过的，你就是太敏感。",
+          "expected": "candidate",
+          "rationale": "有明确否定与标签，适合提醒回应感受。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "孩子：我很难过。家长：嗯，你很在意这次邀请。",
+          "expected": "do_not_flag",
+          "rationale": "已有承认，不按词汇表挑错。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：没事了。",
+          "expected": "insufficient_context",
+          "rationale": "可能是在确认危险结束，也可能在敷衍，缺少背景。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch01-R02",
+      "title": "把接纳感受与行为边界同时说清",
+      "source_claim": "本节练习示范认可兴趣或感受后仍限制具体行为。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0006.xhtml",
+          "block_ids": [
+            "p0012",
+            "p0015",
+            "p0024",
+            "p0026"
+          ]
+        }
+      ],
+      "project_adaptation": "遇到合理边界保留其内容，只帮助去掉羞辱并补充可行行动。",
+      "observable_signals": [
+        "家长对具体行为提出限制",
+        "限制与孩子已表达的愿望冲突"
+      ],
+      "requires_context": [
+        "行为的实际风险",
+        "孩子能否理解和执行"
+      ],
+      "do_not_infer": [
+        "设限本身是攻击",
+        "共情后必须让步"
+      ],
+      "response_options": [
+        "你想继续玩；这件易碎品不能拿，我们可以换一个。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "孩子：我不想排队！家长：别丢人，你怎么这么差劲！",
+          "expected": "candidate",
+          "rationale": "可保留排队边界，去掉人格羞辱。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：我知道你很生气，但不能踢别人，我们先退到旁边。",
+          "expected": "do_not_flag",
+          "rationale": "感受与行为界限并存，不应误报。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "家长：不行。",
+          "expected": "insufficient_context",
+          "rationale": "缺少对象和风险，不能单凭拒绝判错。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "KIDS-ch01-R03",
+      "title": "让感受的猜测可以被修正",
+      "source_claim": "本节用简短回应或说出可能的感受来支持继续表达，并不要求固定模板。",
+      "source_refs": [
+        {
+          "href": "OEBPS/Text/part0006.xhtml",
+          "block_ids": [
+            "p0028",
+            "p0031",
+            "p0058"
+          ]
+        }
+      ],
+      "project_adaptation": "系统对感受的解释必须可供用户否认；不把试探性回应当声学诊断。",
+      "observable_signals": [
+        "说话人表达犹豫或矛盾",
+        "回应者尝试复述"
+      ],
+      "requires_context": [
+        "对方是否确认该复述",
+        "表达的具体选择"
+      ],
+      "do_not_infer": [
+        "已经知道孩子真正需要什么"
+      ],
+      "response_options": [
+        "你有点想去，也有点犹豫，我理解对了吗？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "孩子：我不太想去同学家。家长：别装了，你就是嫉妒她。",
+          "expected": "candidate",
+          "rationale": "需要把强加动机转成可修正的理解。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "家长：是担心不熟悉吗？孩子：不是，我今天太累。家长：明白，是想休息。",
+          "expected": "do_not_flag",
+          "rationale": "对方修正得到接纳，是积极互动。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "孩子：随便。",
+          "expected": "insufficient_context",
+          "rationale": "无法确定情绪，更不能强行命名。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "把一段含否定感受的对话改成“承认感受+可执行边界”，不替孩子决定感受名称。",
+    "success_criteria": [
+      "不否认情绪",
+      "必要限制仍明确",
+      "给孩子纠正解释的机会"
+    ]
+  }
+}

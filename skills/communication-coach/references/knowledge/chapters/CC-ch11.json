@@ -1,0 +1,159 @@
+{
+  "id": "CC-ch11",
+  "book_id": "CC",
+  "title": "第11章 开始行动：如何把关键对话转变成行动和结果",
+  "kind": "chapter",
+  "source_summary": [
+    "本章区分信息交流、形成共同理解和实际决策；讨论过某个方向不代表具体支出或行动已获得同意。",
+    "作者列出命令、顾问、投票和共识四种决策方式，建议先说明采用什么方式、谁决定及其理由。",
+    "本章建议根据受影响者、信息、支持和效率考虑参与者；这是管理框架，不是所有家庭决定的授权规则。",
+    "对已接受的行动，作者建议明确行动人、目标、时间和后续确认方式，并记录安排。",
+    "在一对一谈话中可先概括理解，再确认下一步与联系安排；作者也承认不一定当场作决定。"
+  ],
+  "key_distinctions": [
+    "讨论方向与授权行动不同",
+    "表达意见与同意决定不同",
+    "提出建议与作出承诺不同",
+    "复查安排与监督控制不同"
+  ],
+  "application_ideas": [
+    "报告将待讨论建议、明确拒绝和双方已同意行动分栏，绝不替用户生成承诺。",
+    "如需行动清单，优先保留一项具体安排及可修订条件。"
+  ],
+  "limitations": [
+    "父母或经理的管理类比不能用于剥夺成年人、未成年人的基本边界和实际参与权。",
+    "投票或多数同意不能替代个人对身体、隐私等事项的同意。",
+    "不采用每次谈话总要有承诺的硬性要求；没有准备好时可保持未决定。",
+    "本章建议避免法律话题不转为限制寻求专业支持的规则。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch11-R01",
+      "title": "先确认谁决定，别把讨论当授权",
+      "source_claim": "作者建议明确讨论与决策的差别，并公开采用的决策方式和参与范围。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_037.html",
+          "block_ids": [
+            "p0009",
+            "p0011",
+            "p0012",
+            "p0013",
+            "p0016",
+            "p0021",
+            "p0022",
+            "p0040",
+            "p0043",
+            "p0044"
+          ]
+        }
+      ],
+      "project_adaptation": "只按明确授权记录决定；共同方向、沉默或发过意见均不等于允许执行。",
+      "observable_signals": [
+        "讨论后单方面支出或替人答应",
+        "双方对是否已决定有不同理解"
+      ],
+      "requires_context": [
+        "此前授权的范围",
+        "决定影响谁及是否需本人同意"
+      ],
+      "do_not_infer": [
+        "发言即同意",
+        "一家之主可决定他人一切事务"
+      ],
+      "response_options": [
+        "我们只是讨论选项，还是已经同意这个具体安排？哪些部分还需要确认？"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：你说周末出游不错，所以我替你请假并付了定金。乙：我没同意请假。",
+          "expected": "candidate",
+          "rationale": "方向讨论被当作具体授权，应分开核对。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：这次由你在五百元预算内订餐。乙：好，我订好后发你确认。",
+          "expected": "do_not_flag",
+          "rationale": "已明确授权范围，无须重新判为自作主张。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：就这么办吧。",
+          "expected": "insufficient_context",
+          "rationale": "指代、授权者和后果不清，不能生成决定记录。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch11-R02",
+      "title": "把已同意的下一步写成具体安排",
+      "source_claim": "本章WWWF建议明确谁做什么、何时做及如何后续确认，并在谈话结束时核对理解。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_037.html",
+          "block_ids": [
+            "p0047",
+            "p0048",
+            "p0049",
+            "p0050",
+            "p0051",
+            "p0052",
+            "p0053",
+            "p0074",
+            "p0075",
+            "p0076",
+            "p0077",
+            "p0079"
+          ]
+        }
+      ],
+      "project_adaptation": "只有用户确认的内容进入行动项，未同意部分标待定；复查是双方接受的联系安排而非监控。",
+      "observable_signals": [
+        "已有模糊承诺如以后注意",
+        "双方不清楚各自负责什么"
+      ],
+      "requires_context": [
+        "实际同意的目标",
+        "可行时间和联系意愿"
+      ],
+      "do_not_infer": [
+        "没有任务就代表对话失败",
+        "系统建议已成为用户承诺"
+      ],
+      "response_options": [
+        "若你们愿意，确认一件事：谁负责哪一步，何时再核对是否好用。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：以后家务一起做。乙：好。甲：要不要先试一周，我洗碗，你收桌，周日再看？",
+          "expected": "candidate",
+          "rationale": "将模糊意向变成待双方确认的小安排。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：我还没想好，也不想现在承诺。乙：好，先保持未决定。",
+          "expected": "do_not_flag",
+          "rationale": "允许没有行动结论，不能自动添加任务。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：跟上次一样。",
+          "expected": "insufficient_context",
+          "rationale": "之前安排不可见，不能断言不具体或已执行。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "把一段谈话结果分成已决定、待定、拒绝三栏；只对已决定的一项补充执行细节。",
+    "success_criteria": [
+      "不把沉默当同意",
+      "授权范围明确",
+      "没有承诺的事项保持待定"
+    ]
+  }
+}

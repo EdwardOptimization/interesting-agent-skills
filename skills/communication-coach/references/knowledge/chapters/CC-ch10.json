@@ -1,0 +1,151 @@
+{
+  "id": "CC-ch10",
+  "book_id": "CC",
+  "title": "第10章 掌控自我：面对严厉的反馈如何保持韧性",
+  "kind": "chapter",
+  "source_summary": [
+    "本章从收到严厉评价的经历出发，强调除了改进表达者的方式，也可以学习如何处理收到的反馈。",
+    "作者以拿回自己的笔比喻不让别人的评价全面定义自我价值，并区分个人价值与可反思的行为。",
+    "本章提出CURE：先整理状态、理解具体反馈、需要时暂停恢复，再筛选意见并决定是否回应和行动。",
+    "作者承认反馈可能真实、虚假或混合，也承认存在工作、关系或身体方面的真实威胁。",
+    "本章用TOSA机构故事和调查叙述支持其模型，但对言语伤害主要源于接收者内在问题等强论断，本项目不予采纳。"
+  ],
+  "key_distinctions": [
+    "理解反馈与接受反馈不同",
+    "具体行为评价与整体自我价值不同",
+    "可选择的反思与强迫承受羞辱不同",
+    "主观不适与实际威胁都值得分别处理"
+  ],
+  "application_ideas": [
+    "复盘允许先暂停，之后核对具体材料，再决定采纳、部分采纳或拒绝。",
+    "工具对自己的意见保留撤回和修正渠道，不把用户被冒犯当其需要改造的证据。"
+  ],
+  "limitations": [
+    "不采纳“除非允许否则无法被伤害”、成年人普遍能自行保证安全、只有害怕才生气等通则。",
+    "TOSA集体激烈反馈案例不转为家庭操作指南；不组织围攻式批评或要求忍受羞辱。",
+    "“反馈总有真相”不能用于要求从辱骂中找自身错误，也不保证所有意见都有价值。",
+    "不将痛苦归因于用户自我价值不足；真实威胁和权力后果需要独立处理。",
+    "调查445例与企业评分未独立核实，图片只是书内顾客评价，不证明方法有效。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch10-R01",
+      "title": "收到反馈可以先澄清、暂停，再决定采纳",
+      "source_claim": "作者建议请对方举例，区分收集反馈与整理反馈，并明确有准备好了再回应的权利。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_034.html",
+          "block_ids": [
+            "p0080",
+            "p0088",
+            "p0089",
+            "p0090",
+            "p0096",
+            "p0097",
+            "p0098"
+          ]
+        }
+      ],
+      "project_adaptation": "给用户提供现在回应、稍后核对或拒绝无依据评价的选择；不因暂停而判防御。",
+      "observable_signals": [
+        "收到笼统批评或突如其来的反馈",
+        "对方要求立即同意和承诺"
+      ],
+      "requires_context": [
+        "反馈的具体实例和证据",
+        "用户是否愿意继续及是否安全"
+      ],
+      "do_not_infer": [
+        "愿意听就必须采纳",
+        "感到受伤表示不够成熟"
+      ],
+      "response_options": [
+        "请举一个具体例子。我先核对，之后再决定哪些意见适合我。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：你就是不负责任，马上承认！乙：你指哪次安排？我想核对后再答复。",
+          "expected": "candidate",
+          "rationale": "适合澄清具体材料并保留回应时间。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：这个例子我不同意，记录显示我已通知；我不接受这个结论。",
+          "expected": "do_not_flag",
+          "rationale": "有依据的拒绝不应归为抗拒反馈。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "乙：我不想听。",
+          "expected": "insufficient_context",
+          "rationale": "可能是正常边界或确需讨论的任务问题，缺背景。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch10-R02",
+      "title": "把一项行为的改进与整个人的价值分开",
+      "source_claim": "本章用笔的比喻说明自我价值不必由外部评价决定，并建议区分错误和整个人的价值。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_034.html",
+          "block_ids": [
+            "p0036",
+            "p0037",
+            "p0078",
+            "p0080",
+            "p0081",
+            "p0087"
+          ]
+        }
+      ],
+      "project_adaptation": "当用户把一项反馈扩成全盘否定时，先核对具体问题是否成立，再讨论可能的改进；不要求他因此不再痛苦或继续接受伤害，也不默认辱骂含有应认领的错误。",
+      "observable_signals": [
+        "本人把单次错误推为整个人没价值",
+        "反馈直接包含人格贬低"
+      ],
+      "requires_context": [
+        "实际错误范围",
+        "话语是自述、引用还是被强迫认领"
+      ],
+      "do_not_infer": [
+        "受伤是因为内心不够强大",
+        "行为无须承担后果"
+      ],
+      "response_options": [
+        "先核对这次是否真的有具体问题；如果有，只处理这件事，不给整个人下结论。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "用户：报告说我这句没接住孩子的感受，那我肯定不是个好妈妈。",
+          "expected": "candidate",
+          "rationale": "适合把具体反馈与整体身份分开。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "用户：这次我没有按时接到孩子，我要补好备用安排。",
+          "expected": "do_not_flag",
+          "rationale": "已经聚焦行为责任，不必否定其认真处理。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "用户：我真差。",
+          "expected": "insufficient_context",
+          "rationale": "缺少事情、范围及是否自嘲，不能自动解释成身份危机。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "给一条你不同意的反馈写出核对问题、可用材料和三种选择：采纳、部分采纳、拒绝。",
+    "success_criteria": [
+      "不强求立刻答复",
+      "行为与价值分开",
+      "保留真实后果和安全边界"
+    ]
+  }
+}

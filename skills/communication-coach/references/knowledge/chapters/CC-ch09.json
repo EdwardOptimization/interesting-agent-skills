@@ -1,0 +1,210 @@
+{
+  "id": "CC-ch09",
+  "book_id": "CC",
+  "title": "第9章 了解动机：如何帮助对方走出沉默或暴力状态",
+  "kind": "chapter",
+  "source_summary": [
+    "作者把真诚、好奇和耐心作为倾听准备，建议在对方沉默或强烈回应时先了解其看到的情况和理解。",
+    "本章提出AMPP四种倾听方式：开放询问、描述观察到的表现、用自己的话复述，以及谨慎提出可能的解释。",
+    "复述应让对方确认，而不是机械重复；主动猜测不是首选，也不能代替本人表达。",
+    "作者强调理解并不等于认同，回应不同看法时可明确赞同之处、补充遗漏信息或比较不同材料。",
+    "本章建议提前商量彼此倾听的安排，并承认对方不会因此负有必须听取自己观点的义务；没有相互倾听条件时可以退出。",
+    "作者关于激素、情绪和多数分歧只占很小比例的概括未经本项目核实，不作解释每个人或设检测阈值的依据。"
+  ],
+  "key_distinctions": [
+    "邀请表达与逼迫披露不同",
+    "试探性复述与宣告隐藏动机不同",
+    "理解观点与认可事实不同",
+    "倾听安排与交换义务不同"
+  ],
+  "application_ideas": [
+    "系统优先问用户愿不愿意核对，给简短理解并允许直接纠正。",
+    "复盘比较具体材料而非要求假装同意；停止时不计为不合作。"
+  ],
+  "limitations": [
+    "不能根据还行、沉默、皱眉等词或行为断定隐藏情绪；纯音频不能看到表情，纯转写不能听语气。",
+    "不假定所有沉默或攻击都源于缺安全感，也不要求被攻击者负责安抚对方。",
+    "主动引导容易成为诱导或强加解释，系统只可提供可拒绝的假设；对方否认后不反复追问。",
+    "少量分歧的比例、生理因果与谈判成功故事均不转为普遍规律。",
+    "二维码视频未访问。"
+  ],
+  "rules": [
+    {
+      "id": "CC-ch09-R01",
+      "title": "倾听时把理解交给本人核对",
+      "source_claim": "本章AMPP方法建议询问、描述、复述与谨慎猜测，并提醒避免急于求成；理解不等于同意。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_031.html",
+          "block_ids": [
+            "p0057",
+            "p0058",
+            "p0060",
+            "p0067",
+            "p0080",
+            "p0082",
+            "p0083",
+            "p0092",
+            "p0095"
+          ]
+        }
+      ],
+      "project_adaptation": "优先反映明确说出的内容；若提出感受假设，允许不知道、不回答和纠正，避免从声音推断隐藏动机。",
+      "observable_signals": [
+        "对方已表达体验或担忧",
+        "回应直接代其断言原因"
+      ],
+      "requires_context": [
+        "实际说过什么",
+        "是否愿意继续谈和核对"
+      ],
+      "do_not_infer": [
+        "拒绝回答等于压抑情绪",
+        "镜像能识别真实内心"
+      ],
+      "response_options": [
+        "我理解成你担心安排太紧，是这样吗？也可以现在不谈。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：我今天不想聚会。乙：你就是讨厌我家人，别否认。",
+          "expected": "candidate",
+          "rationale": "有强加解释，可改成开放核对或尊重拒绝。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：我担心赶不上车。乙：是时间太紧吗？甲：不是，我还没买票。乙：明白，先看票。",
+          "expected": "do_not_flag",
+          "rationale": "复述得到更正并被接受，是积极互动。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：还行。",
+          "expected": "insufficient_context",
+          "rationale": "无法仅凭词语判定不满或隐藏意见。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch09-R02",
+      "title": "明确赞同、补充和不同证据各是什么",
+      "source_claim": "作者提出回应时区分赞同、补充遗漏和比较不同观点，而不是把所有差异变成输赢。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_032.html",
+          "block_ids": [
+            "p0007",
+            "p0012",
+            "p0013",
+            "p0014",
+            "p0016",
+            "p0020",
+            "p0021"
+          ]
+        }
+      ],
+      "project_adaptation": "在可核对的事实与价值分歧之间作区分；不强迫双方把已核实事实说成同等可能。",
+      "observable_signals": [
+        "双方重复争论但差异点不清",
+        "一方遗漏或引用不同材料"
+      ],
+      "requires_context": [
+        "双方依赖的记录和时间范围",
+        "争的是事实、偏好还是边界"
+      ],
+      "do_not_infer": [
+        "所有争论都只差一点",
+        "不同意见有相同证据强度"
+      ],
+      "response_options": [
+        "这部分我们一致；我看到的记录在时间上不同，我们一起核对这点。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：你一点都不关心这件事。乙：我关心；我不同意的是预算额度。",
+          "expected": "candidate",
+          "rationale": "适合明确一致部分与真正差异。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：收据写的是周五。乙：我刚才记错了，是周五。",
+          "expected": "do_not_flag",
+          "rationale": "事实已核对，无需硬造两种同等有效的看法。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：我跟你不一样。",
+          "expected": "insufficient_context",
+          "rationale": "差异对象不明，不能判断如何回应。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    },
+    {
+      "id": "CC-ch09-R03",
+      "title": "倾听前可以商量时间与退出条件",
+      "source_claim": "本章建议提前提出相互倾听的安排，并说明不能强迫对方回应，自己也没有听独白的义务。",
+      "source_refs": [
+        {
+          "href": "Guan Jian Dui Hua _Ru He Gao Xiao Neng Gou Tong (Yuan Shu Di 3Ban )_split_032.html",
+          "block_ids": [
+            "p0022",
+            "p0023",
+            "p0024",
+            "p0025",
+            "p0026",
+            "p0027"
+          ]
+        }
+      ],
+      "project_adaptation": "支持自愿的轮流表达和暂停，听过对方不产生必须继续、认同或偿还倾听的义务。",
+      "observable_signals": [
+        "一方自述没有表达机会",
+        "或要求以倾听换取服从和回应"
+      ],
+      "requires_context": [
+        "双方是否愿意谈",
+        "当前是否有安全或照护限制"
+      ],
+      "do_not_infer": [
+        "说话时长相同就公平",
+        "已听过对方就可强求对方留下"
+      ],
+      "response_options": [
+        "我们愿意各说几分钟吗？任何人想停都可以再约。"
+      ],
+      "examples": [
+        {
+          "kind": "positive",
+          "dialogue": "甲：我已经听你说了半小时，你现在必须听我，不许走。",
+          "expected": "candidate",
+          "rationale": "把倾听当强制交换，应尊重暂停并另议安排。"
+        },
+        {
+          "kind": "negative",
+          "dialogue": "甲：我现在没精力听。乙：好，我们明天再确认要不要聊。",
+          "expected": "do_not_flag",
+          "rationale": "承认实际条件，不是应受批评的回避。"
+        },
+        {
+          "kind": "ambiguous",
+          "dialogue": "甲：该我了。",
+          "expected": "insufficient_context",
+          "rationale": "可能是在执行双方约定，也可能强迫，需补背景。"
+        }
+      ],
+      "status": "candidate_not_behaviorally_validated"
+    }
+  ],
+  "exercise": {
+    "prompt": "写一段可以被纠正的复述，再写一个允许拒绝或暂停的轮流表达邀请。",
+    "success_criteria": [
+      "不宣告隐藏情绪",
+      "保留事实核对",
+      "没有强迫披露或交换义务"
+    ]
+  }
+}
